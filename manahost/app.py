@@ -92,7 +92,7 @@ def _localize_legacy_appargs(parser):
 def _create_args_parser(locales_dir):
     """Build AppArgs parser, supporting both new and legacy python-manatools APIs."""
     try:
-        return AppArgs(APP_NAME, localedir=locales_dir).parser
+        parser = AppArgs(APP_NAME, localedir=locales_dir).parser
     except TypeError as exc:
         if "localedir" not in str(exc):
             raise
@@ -101,8 +101,9 @@ def _create_args_parser(locales_dir):
             "Falling back to legacy AppArgs API."
         )
         parser = AppArgs(APP_NAME).parser
-        _localize_legacy_appargs(parser)
-        return parser
+
+    _localize_legacy_appargs(parser)
+    return parser
 
 
 def _configure_logging(args) -> None:

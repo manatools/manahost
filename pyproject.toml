@@ -31,3 +31,7 @@ manahost = "manahost.app:main"
 "share/icons/hicolor/64x64/apps" = ["share/icons/hicolor/64x64/apps/manahost.png"]
 "share/icons/hicolor/128x128/apps" = ["share/icons/hicolor/128x128/apps/manahost.png"]
 "share/icons/hicolor/256x256/apps" = ["share/icons/hicolor/256x256/apps/manahost.png"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
