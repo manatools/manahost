@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: manahost 0.1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-02 15:02+0100\n"
+"POT-Creation-Date: 2026-11-28 17:15+0100\n"
 "PO-Revision-Date: 2026-11-02 20:14+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -22,11 +22,11 @@ msgstr ""
 "(n % 100 >=11 && n % 100 <=14 )) ? 2: 3);\n"
 "X-Generator: Lokalize 25.12.1\n"
 
-#: manahost/__init__.py:27
-msgid "ManaTools manahost"
-msgstr "manahost з ManaTools"
+#: manahost/__init__.py:36
+msgid "manahost - ManaTools hostname control"
+msgstr ""
 
-#: manahost/__init__.py:30
+#: manahost/__init__.py:39
 msgid ""
 "Graphical hostname control tool using org.freedesktop.hostname1 with a "
 "backend-independent ManaTools Abstract User Interface."
@@ -35,159 +35,187 @@ msgstr ""
 "org.freedesktop.hostname1 з незалежним від модуля інтерфейсом абстрагування "
 "ManaTools."
 
-#: manahost/__init__.py:35
+#: manahost/__init__.py:44
 msgid "Manage the system hostname through the systemd hostname1 API."
 msgstr ""
 "Керування назвою вузла системи за допомогою програмного інтерфейсу hostname1 "
 "з systemd."
 
-#: manahost/app.py:99
+#: manahost/app.py:74
+msgid "show this help message and exit"
+msgstr ""
+
+#: manahost/app.py:75
+msgid "start using Gtk backend"
+msgstr ""
+
+#: manahost/app.py:76
+msgid "start using ncurses backend"
+msgstr ""
+
+#: manahost/app.py:77
+msgid "start using Qt backend"
+msgstr ""
+
+#: manahost/app.py:78
+msgid "directory containing localization strings (developer only)"
+msgstr ""
+
+#: manahost/app.py:79
+msgid "show application version and exit"
+msgstr ""
+
+#: manahost/app.py:82 manahost/app.py:83
+msgid "options"
+msgstr ""
+
+#: manahost/app.py:137
 msgid "Developers"
 msgstr "Розробники"
 
-#: manahost/app.py:105
+#: manahost/app.py:143
 msgid "Project Links"
 msgstr "Посилання на проєкт"
 
-#: manahost/app.py:112
+#: manahost/app.py:150
 msgid "Runtime"
 msgstr "Динамічний"
 
-#: manahost/app.py:140
+#: manahost/app.py:177
 msgid "Enable application logging on the console."
 msgstr "Увімкнути ведення журналу програми у консолі."
 
-#: manahost/app.py:141
+#: manahost/app.py:178
 msgid "Write log entries to PATHNAME instead of the console."
 msgstr "Записувати журналу до PATHNAME замість консолі."
 
-#: manahost/app.py:142
+#: manahost/app.py:179
 msgid "Enable debug logging output."
 msgstr "Увімкнути діагностичне виведення до журналу."
 
-#: manahost/dialog.py:36
+#: manahost/dialog.py:37
 msgid "Transient hostname for the current running system."
 msgstr "Тимчасова назва вузла для поточної запущеної системи."
 
-#: manahost/dialog.py:37
+#: manahost/dialog.py:38
 msgid "Persistent hostname stored on disk and used at boot."
 msgstr ""
 "Стала назва вузла, яку буде збережено на диску і використано при "
 "завантаженні системи."
 
-#: manahost/dialog.py:38
+#: manahost/dialog.py:39
 msgid "Human-friendly hostname used in desktop and shell views."
 msgstr ""
 "Зручна для читання назва вузла, яку буде використано у стільничному "
 "середовищі та консолі."
 
-#: manahost/dialog.py:39
+#: manahost/dialog.py:40
 msgid "Desktop icon name representing the machine class."
 msgstr "Назва піктограми стільниці, яка відповідає класу комп'ютера."
 
-#: manahost/dialog.py:40
+#: manahost/dialog.py:41
 msgid "Hardware chassis type (desktop, laptop, vm, server, etc.)."
 msgstr ""
 "Тип апаратної частини (робоча станція, ноутбук, віртуальна машина, сервер "
 "тощо)."
 
-#: manahost/dialog.py:62
+#: manahost/dialog.py:63
 msgid "System hostname"
 msgstr "Загальносистемна назва вузла"
 
-#: manahost/dialog.py:63
+#: manahost/dialog.py:64
 msgid "Hostname"
 msgstr "Назва вузла"
 
-#: manahost/dialog.py:64
+#: manahost/dialog.py:65
 msgid "Static hostname"
 msgstr "Статична назва вузла"
 
-#: manahost/dialog.py:65
+#: manahost/dialog.py:66
 msgid "Pretty hostname"
 msgstr "Зручна назва вузла"
 
-#: manahost/dialog.py:66
+#: manahost/dialog.py:67
 msgid "Icon name"
 msgstr "Назва піктограми"
 
-#: manahost/dialog.py:67
+#: manahost/dialog.py:68
 msgid "Chassis"
 msgstr "Апаратний блок"
 
-#: manahost/dialog.py:70
+#: manahost/dialog.py:71
 msgid "System information"
 msgstr "Дані щодо системи"
 
-#: manahost/dialog.py:71
+#: manahost/dialog.py:72
 msgid "Kernel"
 msgstr "Ядро"
 
-#: manahost/dialog.py:72
+#: manahost/dialog.py:73
 msgid "Operating system"
 msgstr "Операційна система"
 
-#: manahost/dialog.py:73
+#: manahost/dialog.py:74
 msgid "Hardware vendor"
 msgstr "Виробник обладнання"
 
-#: manahost/dialog.py:74
+#: manahost/dialog.py:75
 msgid "Hardware model"
 msgstr "Модель обладнання"
 
-#: manahost/dialog.py:75
+#: manahost/dialog.py:76
 msgid "Hardware SKU"
 msgstr "SKU обладнання"
 
-#: manahost/dialog.py:76
+#: manahost/dialog.py:77
 msgid "Hardware version"
 msgstr "Версія обладнання"
 
-#: manahost/dialog.py:77
+#: manahost/dialog.py:78
 msgid "Firmware version"
 msgstr "Версія мікропрограми"
 
-#: manahost/dialog.py:78
+#: manahost/dialog.py:79
 msgid "Firmware date"
 msgstr "Стан мікропрограми"
 
-#: manahost/dialog.py:79
+#: manahost/dialog.py:80
 msgid "Machine ID"
 msgstr "Ід. комп’ютера"
 
-#: manahost/dialog.py:80
+#: manahost/dialog.py:81
 msgid "Boot ID"
 msgstr "Ід. завантаження"
 
-#: manahost/dialog.py:85
+#: manahost/dialog.py:86
 msgid "&Help"
 msgstr "&Довідка"
 
-#: manahost/dialog.py:86
+#: manahost/dialog.py:87
 msgid "Open help with field descriptions and usage notes."
 msgstr "Відкрити довідку з описами полів на нотатками щодо користування."
 
-#: manahost/dialog.py:89
+#: manahost/dialog.py:90
 msgid "&About"
 msgstr "Пр&о програму"
 
-#: manahost/dialog.py:90
+#: manahost/dialog.py:91
 msgid "Show application information, version and credits."
 msgstr "Показати дані щодо програми, версію та подяки авторам."
 
-#: manahost/dialog.py:93
+#: manahost/dialog.py:94
 msgid "&Save"
 msgstr "З&берегти"
 
-#: manahost/dialog.py:95
+#: manahost/dialog.py:96
 msgid "Save modified hostname values to the system."
 msgstr "Зберегти змінені значення назв вузла до системи."
 
-#: manahost/dialog.py:98
+#: manahost/dialog.py:99
 msgid "&Close"
 msgstr "За&крити"
 
-#: manahost/dialog.py:99
+#: manahost/dialog.py:100
 msgid "Close this dialog without applying new changes."
 msgstr "Закрити це вікно без застосування змін."
 
@@ -209,11 +237,11 @@ msgstr "Перегляд"
 msgid "Preview of the icon selected in Icon name."
 msgstr "Перегляд піктограми, яку вибрано у полі «Назва піктограми»."
 
-#: manahost/dialog.py:297
+#: manahost/dialog.py:295
 msgid "Invalid input"
 msgstr "Некоректні вхідні дані"
 
-#: manahost/dialog.py:298
+#: manahost/dialog.py:296
 #, python-format
 msgid ""
 "One or more fields contain invalid values.\n"
@@ -224,11 +252,11 @@ msgstr ""
 "\n"
 "Подробиці: %s"
 
-#: manahost/dialog.py:303
+#: manahost/dialog.py:301
 msgid "Save failed"
 msgstr "Помилка при збереженні"
 
-#: manahost/dialog.py:304
+#: manahost/dialog.py:302
 #, python-format
 msgid ""
 "Unable to save hostname values through D-Bus.\n"
@@ -239,11 +267,11 @@ msgstr ""
 "\n"
 "Подробиці: %s"
 
-#: manahost/dialog.py:314
+#: manahost/dialog.py:315
 msgid "Reload failed"
 msgstr "Не вдалося перезавантажити"
 
-#: manahost/dialog.py:315
+#: manahost/dialog.py:316
 #, python-format
 msgid ""
 "Changes were sent, but reloading current system values failed.\n"
@@ -294,47 +322,19 @@ msgid ""
 "property exposes the icon name following the XDG icon naming specification."
 "<br>If not set, information such as the chassis type (see below) is used to "
 "find a suitable fallback icon name (i.e. <i>computer-laptop</i> vs. "
-"<i>computer-desktop</i> is picked based on the chassis information). If no "
-"such data is available, the empty string is returned.<br>In that case an "
-"application should fall back to a replacement icon, for example <i>computer</"
-"i>.<br>If this property is set to the empty string, the automatic fallback "
-"name selection is enabled again.</li><li><b>Chassis</b>: hardware type "
-"(desktop, laptop, vm, server, etc.). This property exposes a chassis type, "
-"one of the currently defined chassis types.<br>Note that in most cases the "
-"chassis type will be determined automatically from DMI/SMBIOS/ACPI firmware "
-"information.<br>Writing to this setting is hence useful only to override "
-"misdetected chassis types, or to configure the chassis type if it could not "
-"be auto-detected.<br>Set this property to the empty string to reenable the "
-"automatic detection of the chassis type from firmware information.</li></ul>"
+"<i>computer-desktop</i> is picked based on the chassis information).<br>In "
+"that case an application should fall back to a replacement icon, for example "
+"<i>computer</i>.<br>If this property is set to the empty string, the "
+"automatic fallback name selection is enabled again.</li><li><b>Chassis</b>: "
+"hardware type (desktop, laptop, vm, server, etc.). This property exposes a "
+"chassis type, one of the currently defined chassis types.<br>Note that in "
+"most cases the chassis type will be determined automatically from DMI/SMBIOS/"
+"ACPI firmware information.<br>Writing to this setting is hence useful only "
+"to override misdetected chassis types, or to configure the chassis type if "
+"it could not be auto-detected.<br>Set this property to the empty string to "
+"reenable the automatic detection of the chassis type from firmware "
+"information.</li></ul>"
 msgstr ""
-"<ul><li><b>Назва вузла</b>: поточна назва вузла у системі. Це фактична назва "
-"вузла, налаштована в ядрі.<br>Вона може відрізнятися від статичної назви "
-"вузла. Це значення ніколи не буває порожнім.</li><li><b>Статична назва "
-"вузла</b>: стала назва вузла, яка зберігається на диску та визначена у "
-"файлі /etc/hostname.</li><li><b>Зручна назва</b>: назва, призначена для "
-"показу користувачеві. Це довільний рядок у кодуванні UTF-8, який буде "
-"використано для представлення вузла користувачеві.<br>Інтерфейси користувача "
-"повинні забезпечувати синхронізацію зручної назви та статичної назви вузла. "
-"Наприклад, якщо зручна назва — <i>Lennart’s Computer</i>, то статична назва "
-"бути <i>lennarts-computer</i>.</li><li><b>Назва піктограми</b>: "
-"ідентифікатор піктограми для комп'ютера. Це значення вказує назву піктограми "
-"відповідно до специфікації іменування піктограм XDG.<br>Якщо значення не "
-"задано, для пошуку відповідної піктограми типово буде використано відомості "
-"про тип апаратної частини (див. нижче) — наприклад, буде вибрано <i>computer-"
-"laptop</i> або <i>computer-desktop</i> залежно від типу пристрою. Якщо таких "
-"даних немає, буде повернуто порожній рядок.<br>У такому разі програма має "
-"використовувати запасну піктограму, наприклад <i>computer</i>.<br>Якщо для "
-"цієї властивості встановлено порожній рядок, автоматичний підбір назви "
-"піктограми типово буде увімкнено знову.</li><li><b>Апаратна частина</b>: тип "
-"апаратного забезпечення (робоча станція, ноутбук, віртуальна машина, сервер "
-"тощо).</li></ul> Ця властивість вказує тип апаратної частини — один із "
-"наявних визначених типів.<br>Зауважте, що в більшості випадків тип апаратної "
-"частини визначається автоматично на основі даних мікропрограми (DMI/SMBIOS/"
-"ACPI).<br>Отже, зміна цього параметра доцільна лише в тому разі, якщо тип "
-"апаратної частини було визначено неправильно, або якщо його не вдалося "
-"виявити автоматично.<br>Щоб відновити автоматичне визначення типу апаратної "
-"частини на основі даних мікропрограми, встановіть для цієї властивості "
-"значення порожнього рядка.</li></ul>"
 
 #: manahost/helpinfo.py:68
 msgid ""
@@ -355,3 +355,66 @@ msgstr ""
 "Після натискання кнопки «Зберегти» зміни буде надіслано за допомогою D-Bus, "
 "а вміст значень у вікні буде перезавантажено з системи, щоб показати "
 "поточний стан."
+
+#~ msgid ""
+#~ "<ul><li><b>Hostname</b>: transient runtime hostname. This property is the "
+#~ "actual hostname configured in the kernel.<br>It can be different from the "
+#~ "static hostname. This property is never empty.</li><li><b>Static "
+#~ "hostname</b>: persistent hostname saved on disk and configured in /etc/"
+#~ "hostname.</li><li><b>Pretty hostname</b>: user-friendly display name. "
+#~ "This property exposes the pretty hostname which is a free-form UTF-8 "
+#~ "hostname for presentation to the user.<br>User interfaces should ensure "
+#~ "that the pretty hostname and the static hostname stay in sync. E.g. when "
+#~ "the former is <i>Lennart’s Computer</i> the latter should be <i>lennarts-"
+#~ "computer</i>.</li><li><b>Icon name</b>: desktop icon identifier for the "
+#~ "machine. This property exposes the icon name following the XDG icon "
+#~ "naming specification.<br>If not set, information such as the chassis type "
+#~ "(see below) is used to find a suitable fallback icon name (i.e. "
+#~ "<i>computer-laptop</i> vs. <i>computer-desktop</i> is picked based on the "
+#~ "chassis information). If no such data is available, the empty string is "
+#~ "returned.<br>In that case an application should fall back to a "
+#~ "replacement icon, for example <i>computer</i>.<br>If this property is set "
+#~ "to the empty string, the automatic fallback name selection is enabled "
+#~ "again.</li><li><b>Chassis</b>: hardware type (desktop, laptop, vm, "
+#~ "server, etc.). This property exposes a chassis type, one of the currently "
+#~ "defined chassis types.<br>Note that in most cases the chassis type will "
+#~ "be determined automatically from DMI/SMBIOS/ACPI firmware information."
+#~ "<br>Writing to this setting is hence useful only to override misdetected "
+#~ "chassis types, or to configure the chassis type if it could not be auto-"
+#~ "detected.<br>Set this property to the empty string to reenable the "
+#~ "automatic detection of the chassis type from firmware information.</li></"
+#~ "ul>"
+#~ msgstr ""
+#~ "<ul><li><b>Назва вузла</b>: поточна назва вузла у системі. Це фактична "
+#~ "назва вузла, налаштована в ядрі.<br>Вона може відрізнятися від статичної "
+#~ "назви вузла. Це значення ніколи не буває порожнім.</li><li><b>Статична "
+#~ "назва вузла</b>: стала назва вузла, яка зберігається на диску та "
+#~ "визначена у файлі /etc/hostname.</li><li><b>Зручна назва</b>: назва, "
+#~ "призначена для показу користувачеві. Це довільний рядок у кодуванні "
+#~ "UTF-8, який буде використано для представлення вузла користувачеві."
+#~ "<br>Інтерфейси користувача повинні забезпечувати синхронізацію зручної "
+#~ "назви та статичної назви вузла. Наприклад, якщо зручна назва — "
+#~ "<i>Lennart’s Computer</i>, то статична назва бути <i>lennarts-computer</"
+#~ "i>.</li><li><b>Назва піктограми</b>: ідентифікатор піктограми для "
+#~ "комп'ютера. Це значення вказує назву піктограми відповідно до "
+#~ "специфікації іменування піктограм XDG.<br>Якщо значення не задано, для "
+#~ "пошуку відповідної піктограми типово буде використано відомості про тип "
+#~ "апаратної частини (див. нижче) — наприклад, буде вибрано <i>computer-"
+#~ "laptop</i> або <i>computer-desktop</i> залежно від типу пристрою. Якщо "
+#~ "таких даних немає, буде повернуто порожній рядок.<br>У такому разі "
+#~ "програма має використовувати запасну піктограму, наприклад <i>computer</"
+#~ "i>.<br>Якщо для цієї властивості встановлено порожній рядок, автоматичний "
+#~ "підбір назви піктограми типово буде увімкнено знову.</li><li><b>Апаратна "
+#~ "частина</b>: тип апаратного забезпечення (робоча станція, ноутбук, "
+#~ "віртуальна машина, сервер тощо).</li></ul> Ця властивість вказує тип "
+#~ "апаратної частини — один із наявних визначених типів.<br>Зауважте, що в "
+#~ "більшості випадків тип апаратної частини визначається автоматично на "
+#~ "основі даних мікропрограми (DMI/SMBIOS/ACPI).<br>Отже, зміна цього "
+#~ "параметра доцільна лише в тому разі, якщо тип апаратної частини було "
+#~ "визначено неправильно, або якщо його не вдалося виявити автоматично."
+#~ "<br>Щоб відновити автоматичне визначення типу апаратної частини на основі "
+#~ "даних мікропрограми, встановіть для цієї властивості значення порожнього "
+#~ "рядка.</li></ul>"
+
+#~ msgid "ManaTools manahost"
+#~ msgstr "manahost з ManaTools"

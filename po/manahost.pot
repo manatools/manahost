@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: manahost 0.1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-02 15:02+0100\n"
+"POT-Creation-Date: 2026-11-28 17:15+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -17,161 +17,189 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: manahost/__init__.py:27
-msgid "ManaTools manahost"
+#: manahost/__init__.py:36
+msgid "manahost - ManaTools hostname control"
 msgstr ""
 
-#: manahost/__init__.py:30
+#: manahost/__init__.py:39
 msgid ""
 "Graphical hostname control tool using org.freedesktop.hostname1 with a "
 "backend-independent ManaTools Abstract User Interface."
 msgstr ""
 
-#: manahost/__init__.py:35
+#: manahost/__init__.py:44
 msgid "Manage the system hostname through the systemd hostname1 API."
 msgstr ""
 
-#: manahost/app.py:99
+#: manahost/app.py:74
+msgid "show this help message and exit"
+msgstr ""
+
+#: manahost/app.py:75
+msgid "start using Gtk backend"
+msgstr ""
+
+#: manahost/app.py:76
+msgid "start using ncurses backend"
+msgstr ""
+
+#: manahost/app.py:77
+msgid "start using Qt backend"
+msgstr ""
+
+#: manahost/app.py:78
+msgid "directory containing localization strings (developer only)"
+msgstr ""
+
+#: manahost/app.py:79
+msgid "show application version and exit"
+msgstr ""
+
+#: manahost/app.py:82 manahost/app.py:83
+msgid "options"
+msgstr ""
+
+#: manahost/app.py:137
 msgid "Developers"
 msgstr ""
 
-#: manahost/app.py:105
+#: manahost/app.py:143
 msgid "Project Links"
 msgstr ""
 
-#: manahost/app.py:112
+#: manahost/app.py:150
 msgid "Runtime"
 msgstr ""
 
-#: manahost/app.py:140
+#: manahost/app.py:177
 msgid "Enable application logging on the console."
 msgstr ""
 
-#: manahost/app.py:141
+#: manahost/app.py:178
 msgid "Write log entries to PATHNAME instead of the console."
 msgstr ""
 
-#: manahost/app.py:142
+#: manahost/app.py:179
 msgid "Enable debug logging output."
 msgstr ""
 
-#: manahost/dialog.py:36
+#: manahost/dialog.py:37
 msgid "Transient hostname for the current running system."
 msgstr ""
 
-#: manahost/dialog.py:37
+#: manahost/dialog.py:38
 msgid "Persistent hostname stored on disk and used at boot."
 msgstr ""
 
-#: manahost/dialog.py:38
+#: manahost/dialog.py:39
 msgid "Human-friendly hostname used in desktop and shell views."
 msgstr ""
 
-#: manahost/dialog.py:39
+#: manahost/dialog.py:40
 msgid "Desktop icon name representing the machine class."
 msgstr ""
 
-#: manahost/dialog.py:40
+#: manahost/dialog.py:41
 msgid "Hardware chassis type (desktop, laptop, vm, server, etc.)."
 msgstr ""
 
-#: manahost/dialog.py:62
+#: manahost/dialog.py:63
 msgid "System hostname"
 msgstr ""
 
-#: manahost/dialog.py:63
+#: manahost/dialog.py:64
 msgid "Hostname"
 msgstr ""
 
-#: manahost/dialog.py:64
+#: manahost/dialog.py:65
 msgid "Static hostname"
 msgstr ""
 
-#: manahost/dialog.py:65
+#: manahost/dialog.py:66
 msgid "Pretty hostname"
 msgstr ""
 
-#: manahost/dialog.py:66
+#: manahost/dialog.py:67
 msgid "Icon name"
 msgstr ""
 
-#: manahost/dialog.py:67
+#: manahost/dialog.py:68
 msgid "Chassis"
 msgstr ""
 
-#: manahost/dialog.py:70
+#: manahost/dialog.py:71
 msgid "System information"
 msgstr ""
 
-#: manahost/dialog.py:71
+#: manahost/dialog.py:72
 msgid "Kernel"
 msgstr ""
 
-#: manahost/dialog.py:72
+#: manahost/dialog.py:73
 msgid "Operating system"
 msgstr ""
 
-#: manahost/dialog.py:73
+#: manahost/dialog.py:74
 msgid "Hardware vendor"
 msgstr ""
 
-#: manahost/dialog.py:74
+#: manahost/dialog.py:75
 msgid "Hardware model"
 msgstr ""
 
-#: manahost/dialog.py:75
+#: manahost/dialog.py:76
 msgid "Hardware SKU"
 msgstr ""
 
-#: manahost/dialog.py:76
+#: manahost/dialog.py:77
 msgid "Hardware version"
 msgstr ""
 
-#: manahost/dialog.py:77
+#: manahost/dialog.py:78
 msgid "Firmware version"
 msgstr ""
 
-#: manahost/dialog.py:78
+#: manahost/dialog.py:79
 msgid "Firmware date"
 msgstr ""
 
-#: manahost/dialog.py:79
+#: manahost/dialog.py:80
 msgid "Machine ID"
 msgstr ""
 
-#: manahost/dialog.py:80
+#: manahost/dialog.py:81
 msgid "Boot ID"
 msgstr ""
 
-#: manahost/dialog.py:85
+#: manahost/dialog.py:86
 msgid "&Help"
 msgstr ""
 
-#: manahost/dialog.py:86
+#: manahost/dialog.py:87
 msgid "Open help with field descriptions and usage notes."
 msgstr ""
 
-#: manahost/dialog.py:89
+#: manahost/dialog.py:90
 msgid "&About"
 msgstr ""
 
-#: manahost/dialog.py:90
+#: manahost/dialog.py:91
 msgid "Show application information, version and credits."
 msgstr ""
 
-#: manahost/dialog.py:93
+#: manahost/dialog.py:94
 msgid "&Save"
 msgstr ""
 
-#: manahost/dialog.py:95
+#: manahost/dialog.py:96
 msgid "Save modified hostname values to the system."
 msgstr ""
 
-#: manahost/dialog.py:98
+#: manahost/dialog.py:99
 msgid "&Close"
 msgstr ""
 
-#: manahost/dialog.py:99
+#: manahost/dialog.py:100
 msgid "Close this dialog without applying new changes."
 msgstr ""
 
@@ -191,11 +219,11 @@ msgstr ""
 msgid "Preview of the icon selected in Icon name."
 msgstr ""
 
-#: manahost/dialog.py:297
+#: manahost/dialog.py:295
 msgid "Invalid input"
 msgstr ""
 
-#: manahost/dialog.py:298
+#: manahost/dialog.py:296
 #, python-format
 msgid ""
 "One or more fields contain invalid values.\n"
@@ -203,11 +231,11 @@ msgid ""
 "Details: %s"
 msgstr ""
 
-#: manahost/dialog.py:303
+#: manahost/dialog.py:301
 msgid "Save failed"
 msgstr ""
 
-#: manahost/dialog.py:304
+#: manahost/dialog.py:302
 #, python-format
 msgid ""
 "Unable to save hostname values through D-Bus.\n"
@@ -215,11 +243,11 @@ msgid ""
 "Details: %s"
 msgstr ""
 
-#: manahost/dialog.py:314
+#: manahost/dialog.py:315
 msgid "Reload failed"
 msgstr ""
 
-#: manahost/dialog.py:315
+#: manahost/dialog.py:316
 #, python-format
 msgid ""
 "Changes were sent, but reloading current system values failed.\n"
@@ -264,18 +292,18 @@ msgid ""
 "property exposes the icon name following the XDG icon naming specification."
 "<br>If not set, information such as the chassis type (see below) is used to "
 "find a suitable fallback icon name (i.e. <i>computer-laptop</i> vs. "
-"<i>computer-desktop</i> is picked based on the chassis information). If no "
-"such data is available, the empty string is returned.<br>In that case an "
-"application should fall back to a replacement icon, for example <i>computer</"
-"i>.<br>If this property is set to the empty string, the automatic fallback "
-"name selection is enabled again.</li><li><b>Chassis</b>: hardware type "
-"(desktop, laptop, vm, server, etc.). This property exposes a chassis type, "
-"one of the currently defined chassis types.<br>Note that in most cases the "
-"chassis type will be determined automatically from DMI/SMBIOS/ACPI firmware "
-"information.<br>Writing to this setting is hence useful only to override "
-"misdetected chassis types, or to configure the chassis type if it could not "
-"be auto-detected.<br>Set this property to the empty string to reenable the "
-"automatic detection of the chassis type from firmware information.</li></ul>"
+"<i>computer-desktop</i> is picked based on the chassis information).<br>In "
+"that case an application should fall back to a replacement icon, for example "
+"<i>computer</i>.<br>If this property is set to the empty string, the "
+"automatic fallback name selection is enabled again.</li><li><b>Chassis</b>: "
+"hardware type (desktop, laptop, vm, server, etc.). This property exposes a "
+"chassis type, one of the currently defined chassis types.<br>Note that in "
+"most cases the chassis type will be determined automatically from DMI/SMBIOS/"
+"ACPI firmware information.<br>Writing to this setting is hence useful only "
+"to override misdetected chassis types, or to configure the chassis type if "
+"it could not be auto-detected.<br>Set this property to the empty string to "
+"reenable the automatic detection of the chassis type from firmware "
+"information.</li></ul>"
 msgstr ""
 
 #: manahost/helpinfo.py:68

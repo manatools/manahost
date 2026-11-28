@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: manahost 0.1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-02 15:02+0100\n"
+"POT-Creation-Date: 2026-11-28 17:15+0100\n"
 "PO-Revision-Date: 2026-10-31 23:26+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -18,11 +18,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: manahost/__init__.py:27
-msgid "ManaTools manahost"
-msgstr "ManaTools manahost"
+#: manahost/__init__.py:36
+msgid "manahost - ManaTools hostname control"
+msgstr ""
 
-#: manahost/__init__.py:30
+#: manahost/__init__.py:39
 msgid ""
 "Graphical hostname control tool using org.freedesktop.hostname1 with a "
 "backend-independent ManaTools Abstract User Interface."
@@ -31,151 +31,179 @@ msgstr ""
 "org.freedesktop.hostname1 con una interfaccia utente astratta di manatools "
 "indipendente dal backend."
 
-#: manahost/__init__.py:35
+#: manahost/__init__.py:44
 msgid "Manage the system hostname through the systemd hostname1 API."
 msgstr "Gestisce l'hostname di sistema tramite l'API systemd hostname1."
 
-#: manahost/app.py:99
+#: manahost/app.py:74
+msgid "show this help message and exit"
+msgstr "mostra questo messaggio di aiuto ed esce"
+
+#: manahost/app.py:75
+msgid "start using Gtk backend"
+msgstr "avvia usando il backend Gtk"
+
+#: manahost/app.py:76
+msgid "start using ncurses backend"
+msgstr "avvia usando il backend ncurses"
+
+#: manahost/app.py:77
+msgid "start using Qt backend"
+msgstr "avvia usando il backend Qt"
+
+#: manahost/app.py:78
+msgid "directory containing localization strings (developer only)"
+msgstr "directory contenente le stringhe di localizzazione (solo sviluppatori)"
+
+#: manahost/app.py:79
+msgid "show application version and exit"
+msgstr "mostra la versione dell'applicazione ed esce"
+
+#: manahost/app.py:82 manahost/app.py:83
+msgid "options"
+msgstr "opzioni"
+
+#: manahost/app.py:137
 msgid "Developers"
 msgstr "Sviluppatori"
 
-#: manahost/app.py:105
+#: manahost/app.py:143
 msgid "Project Links"
 msgstr "Collegamenti progetto"
 
-#: manahost/app.py:112
+#: manahost/app.py:150
 msgid "Runtime"
 msgstr "Ambiente di esecuzione"
 
-#: manahost/app.py:140
+#: manahost/app.py:177
 msgid "Enable application logging on the console."
 msgstr "Abilita il logging dell'applicazione sulla console."
 
-#: manahost/app.py:141
+#: manahost/app.py:178
 msgid "Write log entries to PATHNAME instead of the console."
 msgstr "Scrive i messaggi di log in PATHNAME invece che sulla console."
 
-#: manahost/app.py:142
+#: manahost/app.py:179
 msgid "Enable debug logging output."
 msgstr "Abilita l'output di logging di debug."
 
-#: manahost/dialog.py:36
+#: manahost/dialog.py:37
 msgid "Transient hostname for the current running system."
 msgstr "Nome host transitorio del sistema attualmente in esecuzione."
 
-#: manahost/dialog.py:37
+#: manahost/dialog.py:38
 msgid "Persistent hostname stored on disk and used at boot."
 msgstr "Nome host persistente memorizzato su disco e usato all'avvio."
 
-#: manahost/dialog.py:38
+#: manahost/dialog.py:39
 msgid "Human-friendly hostname used in desktop and shell views."
 msgstr "Nome host leggibile usato nelle viste del desktop e della shell."
 
-#: manahost/dialog.py:39
+#: manahost/dialog.py:40
 msgid "Desktop icon name representing the machine class."
 msgstr "Nome dell'icona desktop che rappresenta la classe della macchina."
 
-#: manahost/dialog.py:40
+#: manahost/dialog.py:41
 msgid "Hardware chassis type (desktop, laptop, vm, server, etc.)."
 msgstr "Tipo di chassis hardware (desktop, laptop, VM, server, ecc.)."
 
-#: manahost/dialog.py:62
+#: manahost/dialog.py:63
 msgid "System hostname"
 msgstr "Hostname di sistema"
 
-#: manahost/dialog.py:63
+#: manahost/dialog.py:64
 msgid "Hostname"
 msgstr "Hostname"
 
-#: manahost/dialog.py:64
+#: manahost/dialog.py:65
 msgid "Static hostname"
 msgstr "Hostname statico"
 
-#: manahost/dialog.py:65
+#: manahost/dialog.py:66
 msgid "Pretty hostname"
 msgstr "Hostname leggibile"
 
-#: manahost/dialog.py:66
+#: manahost/dialog.py:67
 msgid "Icon name"
 msgstr "Nome icona"
 
-#: manahost/dialog.py:67
+#: manahost/dialog.py:68
 msgid "Chassis"
 msgstr "Chassis"
 
-#: manahost/dialog.py:70
+#: manahost/dialog.py:71
 msgid "System information"
 msgstr "Informazioni di sistema"
 
-#: manahost/dialog.py:71
+#: manahost/dialog.py:72
 msgid "Kernel"
 msgstr "Kernel"
 
-#: manahost/dialog.py:72
+#: manahost/dialog.py:73
 msgid "Operating system"
 msgstr "Sistema operativo"
 
-#: manahost/dialog.py:73
+#: manahost/dialog.py:74
 msgid "Hardware vendor"
 msgstr "Produttore hardware"
 
-#: manahost/dialog.py:74
+#: manahost/dialog.py:75
 msgid "Hardware model"
 msgstr "Modello hardware"
 
-#: manahost/dialog.py:75
+#: manahost/dialog.py:76
 msgid "Hardware SKU"
 msgstr "SKU hardware"
 
-#: manahost/dialog.py:76
+#: manahost/dialog.py:77
 msgid "Hardware version"
 msgstr "Versione hardware"
 
-#: manahost/dialog.py:77
+#: manahost/dialog.py:78
 msgid "Firmware version"
 msgstr "Versione firmware"
 
-#: manahost/dialog.py:78
+#: manahost/dialog.py:79
 msgid "Firmware date"
 msgstr "Data firmware"
 
-#: manahost/dialog.py:79
+#: manahost/dialog.py:80
 msgid "Machine ID"
 msgstr "ID macchina"
 
-#: manahost/dialog.py:80
+#: manahost/dialog.py:81
 msgid "Boot ID"
 msgstr "ID avvio"
 
-#: manahost/dialog.py:85
+#: manahost/dialog.py:86
 msgid "&Help"
 msgstr "&Aiuto"
 
-#: manahost/dialog.py:86
+#: manahost/dialog.py:87
 msgid "Open help with field descriptions and usage notes."
 msgstr "Apri la guida con descrizioni dei campi e note d'uso."
 
-#: manahost/dialog.py:89
+#: manahost/dialog.py:90
 msgid "&About"
 msgstr "&Informazioni"
 
-#: manahost/dialog.py:90
+#: manahost/dialog.py:91
 msgid "Show application information, version and credits."
 msgstr "Mostra informazioni sull'applicazione, la versione e i crediti."
 
-#: manahost/dialog.py:93
+#: manahost/dialog.py:94
 msgid "&Save"
 msgstr "&Salva"
 
-#: manahost/dialog.py:95
+#: manahost/dialog.py:96
 msgid "Save modified hostname values to the system."
 msgstr "Salva i valori modificati dell'hostname nel sistema."
 
-#: manahost/dialog.py:98
+#: manahost/dialog.py:99
 msgid "&Close"
 msgstr "&Chiudi"
 
-#: manahost/dialog.py:99
+#: manahost/dialog.py:100
 msgid "Close this dialog without applying new changes."
 msgstr "Chiudi questa finestra senza applicare le nuove modifiche."
 
@@ -196,11 +224,11 @@ msgstr "Anteprima"
 msgid "Preview of the icon selected in Icon name."
 msgstr "Anteprima dell'icona selezionata nel campo Nome icona."
 
-#: manahost/dialog.py:297
+#: manahost/dialog.py:295
 msgid "Invalid input"
 msgstr "Input non valido"
 
-#: manahost/dialog.py:298
+#: manahost/dialog.py:296
 #, python-format
 msgid ""
 "One or more fields contain invalid values.\n"
@@ -211,11 +239,11 @@ msgstr ""
 "\n"
 "Dettagli: %s"
 
-#: manahost/dialog.py:303
+#: manahost/dialog.py:301
 msgid "Save failed"
 msgstr "Salvataggio non riuscito"
 
-#: manahost/dialog.py:304
+#: manahost/dialog.py:302
 #, python-format
 msgid ""
 "Unable to save hostname values through D-Bus.\n"
@@ -226,11 +254,11 @@ msgstr ""
 "\n"
 "Dettagli: %s"
 
-#: manahost/dialog.py:314
+#: manahost/dialog.py:315
 msgid "Reload failed"
 msgstr "Ricaricamento non riuscito"
 
-#: manahost/dialog.py:315
+#: manahost/dialog.py:316
 #, python-format
 msgid ""
 "Changes were sent, but reloading current system values failed.\n"
@@ -281,47 +309,19 @@ msgid ""
 "property exposes the icon name following the XDG icon naming specification."
 "<br>If not set, information such as the chassis type (see below) is used to "
 "find a suitable fallback icon name (i.e. <i>computer-laptop</i> vs. "
-"<i>computer-desktop</i> is picked based on the chassis information). If no "
-"such data is available, the empty string is returned.<br>In that case an "
-"application should fall back to a replacement icon, for example <i>computer</"
-"i>.<br>If this property is set to the empty string, the automatic fallback "
-"name selection is enabled again.</li><li><b>Chassis</b>: hardware type "
-"(desktop, laptop, vm, server, etc.). This property exposes a chassis type, "
-"one of the currently defined chassis types.<br>Note that in most cases the "
-"chassis type will be determined automatically from DMI/SMBIOS/ACPI firmware "
-"information.<br>Writing to this setting is hence useful only to override "
-"misdetected chassis types, or to configure the chassis type if it could not "
-"be auto-detected.<br>Set this property to the empty string to reenable the "
-"automatic detection of the chassis type from firmware information.</li></ul>"
+"<i>computer-desktop</i> is picked based on the chassis information).<br>In "
+"that case an application should fall back to a replacement icon, for example "
+"<i>computer</i>.<br>If this property is set to the empty string, the "
+"automatic fallback name selection is enabled again.</li><li><b>Chassis</b>: "
+"hardware type (desktop, laptop, vm, server, etc.). This property exposes a "
+"chassis type, one of the currently defined chassis types.<br>Note that in "
+"most cases the chassis type will be determined automatically from DMI/SMBIOS/"
+"ACPI firmware information.<br>Writing to this setting is hence useful only "
+"to override misdetected chassis types, or to configure the chassis type if "
+"it could not be auto-detected.<br>Set this property to the empty string to "
+"reenable the automatic detection of the chassis type from firmware "
+"information.</li></ul>"
 msgstr ""
-"<ul><li><b>Hostname</b>: hostname transitorio in fase di esecuzione. Questa "
-"proprietà è il nome host reale configurato nel kernel.<br>Può differire "
-"dall'hostname statico. Questa proprietà non è mai vuota.</li><li><b>Hostname "
-"statico</b>: hostname persistente salvato su disco e configurato in /etc/"
-"hostname.</li><li><b>Hostname leggibile</b>: nome visualizzato amichevole "
-"all'utente. Questa proprietà espone l'hostname leggibile, un nome host UTF-8 "
-"libero per la presentazione all'utente.<br>Le interfacce utente devono "
-"assicurarsi che l'hostname leggibile e quello statico rimangano "
-"sincronizzati. Ad esempio, se il primo è <i>Computer di Lennart</i>, il "
-"secondo dovrebbe essere <i>computer-di-lennart</i>.</li><li><b>Nome icona</"
-"b>: identificativo dell'icona del desktop per la macchina. Questa proprietà "
-"espone il nome dell'icona seguendo la specifica di denominazione delle icone "
-"XDG.<br>Se non impostato, informazioni come il tipo di chassis (vedi sotto) "
-"vengono usate per trovare un nome di icona di fallback adeguato (ad esempio "
-"<i>computer-laptop</i> contro <i>computer-desktop</i> in base alle "
-"informazioni sul chassis). Se non sono disponibili questi dati, viene "
-"restituita una stringa vuota.<br>In quel caso un'applicazione dovrebbe usare "
-"un'icona alternativa, ad esempio <i>computer</i>.<br>Se questa proprietà è "
-"impostata a stringa vuota, la selezione automatica del nome di fallback "
-"viene riattivata.</li><li><b>Chassis</b>: tipo di hardware (desktop, laptop, "
-"VM, server, ecc.). Questa proprietà espone un tipo di chassis, uno dei tipi "
-"attualmente definiti.<br>Nota che nella maggior parte dei casi il tipo di "
-"chassis viene determinato automaticamente dalle informazioni firmware DMI/"
-"SMBIOS/ACPI.<br>Scrivere in questa impostazione è quindi utile solo per "
-"sovrascrivere chassis rilevati in modo errato o per configurare il tipo di "
-"chassis se non è stato possibile rilevarlo automaticamente.<br>Imposta "
-"questa proprietà a stringa vuota per riabilitare il rilevamento automatico "
-"del tipo di chassis dalle informazioni del firmware.</li></ul>"
 
 #: manahost/helpinfo.py:68
 msgid ""
@@ -358,6 +358,66 @@ msgstr ""
 #~ msgstr "<h3>Ambiente di esecuzione</h3><ul>"
 
 #~ msgid ""
+#~ "<ul><li><b>Hostname</b>: transient runtime hostname. This property is the "
+#~ "actual hostname configured in the kernel.<br>It can be different from the "
+#~ "static hostname. This property is never empty.</li><li><b>Static "
+#~ "hostname</b>: persistent hostname saved on disk and configured in /etc/"
+#~ "hostname.</li><li><b>Pretty hostname</b>: user-friendly display name. "
+#~ "This property exposes the pretty hostname which is a free-form UTF-8 "
+#~ "hostname for presentation to the user.<br>User interfaces should ensure "
+#~ "that the pretty hostname and the static hostname stay in sync. E.g. when "
+#~ "the former is <i>Lennart’s Computer</i> the latter should be <i>lennarts-"
+#~ "computer</i>.</li><li><b>Icon name</b>: desktop icon identifier for the "
+#~ "machine. This property exposes the icon name following the XDG icon "
+#~ "naming specification.<br>If not set, information such as the chassis type "
+#~ "(see below) is used to find a suitable fallback icon name (i.e. "
+#~ "<i>computer-laptop</i> vs. <i>computer-desktop</i> is picked based on the "
+#~ "chassis information). If no such data is available, the empty string is "
+#~ "returned.<br>In that case an application should fall back to a "
+#~ "replacement icon, for example <i>computer</i>.<br>If this property is set "
+#~ "to the empty string, the automatic fallback name selection is enabled "
+#~ "again.</li><li><b>Chassis</b>: hardware type (desktop, laptop, vm, "
+#~ "server, etc.). This property exposes a chassis type, one of the currently "
+#~ "defined chassis types.<br>Note that in most cases the chassis type will "
+#~ "be determined automatically from DMI/SMBIOS/ACPI firmware information."
+#~ "<br>Writing to this setting is hence useful only to override misdetected "
+#~ "chassis types, or to configure the chassis type if it could not be auto-"
+#~ "detected.<br>Set this property to the empty string to reenable the "
+#~ "automatic detection of the chassis type from firmware information.</li></"
+#~ "ul>"
+#~ msgstr ""
+#~ "<ul><li><b>Hostname</b>: hostname transitorio in fase di esecuzione. "
+#~ "Questa proprietà è il nome host reale configurato nel kernel.<br>Può "
+#~ "differire dall'hostname statico. Questa proprietà non è mai vuota.</"
+#~ "li><li><b>Hostname statico</b>: hostname persistente salvato su disco e "
+#~ "configurato in /etc/hostname.</li><li><b>Hostname leggibile</b>: nome "
+#~ "visualizzato amichevole all'utente. Questa proprietà espone l'hostname "
+#~ "leggibile, un nome host UTF-8 libero per la presentazione all'utente."
+#~ "<br>Le interfacce utente devono assicurarsi che l'hostname leggibile e "
+#~ "quello statico rimangano sincronizzati. Ad esempio, se il primo è "
+#~ "<i>Computer di Lennart</i>, il secondo dovrebbe essere <i>computer-di-"
+#~ "lennart</i>.</li><li><b>Nome icona</b>: identificativo dell'icona del "
+#~ "desktop per la macchina. Questa proprietà espone il nome dell'icona "
+#~ "seguendo la specifica di denominazione delle icone XDG.<br>Se non "
+#~ "impostato, informazioni come il tipo di chassis (vedi sotto) vengono "
+#~ "usate per trovare un nome di icona di fallback adeguato (ad esempio "
+#~ "<i>computer-laptop</i> contro <i>computer-desktop</i> in base alle "
+#~ "informazioni sul chassis). Se non sono disponibili questi dati, viene "
+#~ "restituita una stringa vuota.<br>In quel caso un'applicazione dovrebbe "
+#~ "usare un'icona alternativa, ad esempio <i>computer</i>.<br>Se questa "
+#~ "proprietà è impostata a stringa vuota, la selezione automatica del nome "
+#~ "di fallback viene riattivata.</li><li><b>Chassis</b>: tipo di hardware "
+#~ "(desktop, laptop, VM, server, ecc.). Questa proprietà espone un tipo di "
+#~ "chassis, uno dei tipi attualmente definiti.<br>Nota che nella maggior "
+#~ "parte dei casi il tipo di chassis viene determinato automaticamente dalle "
+#~ "informazioni firmware DMI/SMBIOS/ACPI.<br>Scrivere in questa impostazione "
+#~ "è quindi utile solo per sovrascrivere chassis rilevati in modo errato o "
+#~ "per configurare il tipo di chassis se non è stato possibile rilevarlo "
+#~ "automaticamente.<br>Imposta questa proprietà a stringa vuota per "
+#~ "riabilitare il rilevamento automatico del tipo di chassis dalle "
+#~ "informazioni del firmware.</li></ul>"
+
+#~ msgid ""
 #~ "Graphical hostname control tool using org.freedesktop.hostname1 with a "
 #~ "backend-independent ManaTools AUI."
 #~ msgstr ""
@@ -367,33 +427,14 @@ msgstr ""
 #~ msgid "ManaTools Hostname control"
 #~ msgstr "Controllo hostname di ManaTools"
 
+#~ msgid "ManaTools manahost"
+#~ msgstr "ManaTools manahost"
+
 #~ msgid "Manage system hostname and machine metadata"
 #~ msgstr "Gestisce l'hostname di sistema e i metadati della macchina"
 
 #~ msgid "Manatools Hostname control"
 #~ msgstr "Controllo hostname di ManaTools"
 
-#~ msgid "directory containing localization strings (developer only)"
-#~ msgstr ""
-#~ "directory contenente le stringhe di localizzazione (solo sviluppatori)"
-
 #~ msgid "hostname;systemd;dbus;manatools;"
 #~ msgstr "hostname;systemd;dbus;manatools;"
-
-#~ msgid "options"
-#~ msgstr "opzioni"
-
-#~ msgid "show application version and exit"
-#~ msgstr "mostra la versione dell'applicazione ed esce"
-
-#~ msgid "show this help message and exit"
-#~ msgstr "mostra questo messaggio di aiuto ed esce"
-
-#~ msgid "start using Gtk backend"
-#~ msgstr "avvia usando il backend Gtk"
-
-#~ msgid "start using Qt backend"
-#~ msgstr "avvia usando il backend Qt"
-
-#~ msgid "start using ncurses backend"
-#~ msgstr "avvia usando il backend ncurses"
