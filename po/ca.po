@@ -1,0 +1,384 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the manahost package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+# Translators:
+# Robert Antoni Buj i Gelonch <rbuj@fedoraproject.org>, 2026
+# Davidmp <medipas@gmail.com>, 2026
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: manahost 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 17:15+0100\n"
+"PO-Revision-Date: 2026-11-02 17:41+0000\n"
+"Last-Translator: Davidmp <medipas@gmail.com>, 2026\n"
+"Language-Team: Catalan (https://app.transifex.com/MageiaLinux/teams/9361/"
+"ca/)\n"
+"Language: ca\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: manahost/__init__.py:36
+msgid "manahost - ManaTools hostname control"
+msgstr "manahost - Control del nom de l'amfitrió a ManaTools"
+
+#: manahost/__init__.py:39
+msgid ""
+"Graphical hostname control tool using org.freedesktop.hostname1 with a "
+"backend-independent ManaTools Abstract User Interface."
+msgstr ""
+"Eina gràfica de control del nom de l'amfitrió que usa "
+"org.freedesktop.hostname1 amb una interfície d'usuari abstracta de ManaTools "
+"independent de l'aplicació de fons."
+
+#: manahost/__init__.py:44
+msgid "Manage the system hostname through the systemd hostname1 API."
+msgstr ""
+"Gestioneu el nom d'amfitrió del sistema mitjançant l'API hostname1 de "
+"systemd."
+
+#: manahost/app.py:74
+msgid "show this help message and exit"
+msgstr "mostra aquest missatge d'ajuda i surt"
+
+#: manahost/app.py:75
+msgid "start using Gtk backend"
+msgstr "comença a usar l'aplicació de fons Gtk"
+
+#: manahost/app.py:76
+msgid "start using ncurses backend"
+msgstr "comença a usar l'aplicació de fons ncurses"
+
+#: manahost/app.py:77
+msgid "start using Qt backend"
+msgstr "comença a usar l'aplicació de fons de Qt"
+
+#: manahost/app.py:78
+msgid "directory containing localization strings (developer only)"
+msgstr ""
+"directori que conté cadenes de localització (només per a desenvolupadors)"
+
+#: manahost/app.py:79
+msgid "show application version and exit"
+msgstr "mostra la versió de l'aplicació i surt"
+
+#: manahost/app.py:82 manahost/app.py:83
+msgid "options"
+msgstr "opcions"
+
+#: manahost/app.py:137
+msgid "Developers"
+msgstr "Desenvolupadors"
+
+#: manahost/app.py:143
+msgid "Project Links"
+msgstr "Enllaços de projectes"
+
+#: manahost/app.py:150
+msgid "Runtime"
+msgstr "Versió d'execució"
+
+#: manahost/app.py:177
+msgid "Enable application logging on the console."
+msgstr "Habilita el registre de l'aplicació a la consola."
+
+#: manahost/app.py:178
+msgid "Write log entries to PATHNAME instead of the console."
+msgstr "Escriu les entrades de registre a PATHNAME en lloc de la consola."
+
+#: manahost/app.py:179
+msgid "Enable debug logging output."
+msgstr "Habilita la sortida de registres de depuració."
+
+#: manahost/dialog.py:37
+msgid "Transient hostname for the current running system."
+msgstr "Nom d'amfitrió efímer per al sistema en execució actual."
+
+#: manahost/dialog.py:38
+msgid "Persistent hostname stored on disk and used at boot."
+msgstr "Nom d'amfitrió persistent desat al disc i usat durant l'arrencada."
+
+#: manahost/dialog.py:39
+msgid "Human-friendly hostname used in desktop and shell views."
+msgstr "Nom d'amfitrió fàcil d'usar amb les vistes d'escriptori i entorn."
+
+#: manahost/dialog.py:40
+msgid "Desktop icon name representing the machine class."
+msgstr "Nom de la icona d'escriptori que representa la classe de màquina."
+
+#: manahost/dialog.py:41
+msgid "Hardware chassis type (desktop, laptop, vm, server, etc.)."
+msgstr ""
+"Tipus de xassís del maquinari (escriptori, portàtil, màquina virtual, "
+"servidor, etc.)"
+
+#: manahost/dialog.py:63
+msgid "System hostname"
+msgstr "Nom d'amfitrió del sistema"
+
+#: manahost/dialog.py:64
+msgid "Hostname"
+msgstr "Nom d'amfitrió"
+
+#: manahost/dialog.py:65
+msgid "Static hostname"
+msgstr "Nom d'amfitrió estàtic"
+
+#: manahost/dialog.py:66
+msgid "Pretty hostname"
+msgstr "Nom d'amfitrió bonic"
+
+#: manahost/dialog.py:67
+msgid "Icon name"
+msgstr "Nom de la icona"
+
+#: manahost/dialog.py:68
+msgid "Chassis"
+msgstr "Xassís"
+
+#: manahost/dialog.py:71
+msgid "System information"
+msgstr "Informació del sistema"
+
+#: manahost/dialog.py:72
+msgid "Kernel"
+msgstr "Nucli"
+
+#: manahost/dialog.py:73
+msgid "Operating system"
+msgstr "Sistema operatiu"
+
+#: manahost/dialog.py:74
+msgid "Hardware vendor"
+msgstr "Proveïdor del maquinari"
+
+#: manahost/dialog.py:75
+msgid "Hardware model"
+msgstr "Model del maquinari"
+
+#: manahost/dialog.py:76
+msgid "Hardware SKU"
+msgstr "Unitat de manteniment d'estoc del maquinari"
+
+#: manahost/dialog.py:77
+msgid "Hardware version"
+msgstr "Versió del maquinari"
+
+#: manahost/dialog.py:78
+msgid "Firmware version"
+msgstr "Versió del microprogramari"
+
+#: manahost/dialog.py:79
+msgid "Firmware date"
+msgstr "Data del microprogramari"
+
+#: manahost/dialog.py:80
+msgid "Machine ID"
+msgstr "ID de la màquina"
+
+#: manahost/dialog.py:81
+msgid "Boot ID"
+msgstr "ID d'arrencada"
+
+#: manahost/dialog.py:86
+msgid "&Help"
+msgstr "A&juda"
+
+#: manahost/dialog.py:87
+msgid "Open help with field descriptions and usage notes."
+msgstr "Obre l'ajuda amb les descripcions dels camps i les notes d'ús."
+
+#: manahost/dialog.py:90
+msgid "&About"
+msgstr "Quant &a"
+
+#: manahost/dialog.py:91
+msgid "Show application information, version and credits."
+msgstr "Mostra la informació de l'aplicació, la versió i els crèdits."
+
+#: manahost/dialog.py:94
+msgid "&Save"
+msgstr "De&sa"
+
+#: manahost/dialog.py:96
+msgid "Save modified hostname values to the system."
+msgstr "Desa al sistema els valors modificats del nom de l'amfitrió."
+
+#: manahost/dialog.py:99
+msgid "&Close"
+msgstr "Tan&ca"
+
+#: manahost/dialog.py:100
+msgid "Close this dialog without applying new changes."
+msgstr "Tanca aquest diàleg sense aplicar els canvis nous."
+
+#: manahost/dialog.py:185
+msgid "Allow editing chassis manually"
+msgstr "Permet l'edició manual del xassís."
+
+#: manahost/dialog.py:189
+msgid "Enable only if automatic chassis detection is missing or incorrect."
+msgstr ""
+"Habiliteu-ho només si la detecció automàtica del xassís manca o és "
+"incorrecta."
+
+#: manahost/dialog.py:233
+msgid "Preview"
+msgstr "Previsualització"
+
+#: manahost/dialog.py:236
+msgid "Preview of the icon selected in Icon name."
+msgstr "Previsualització de la icona seleccionada al nom de la icona."
+
+#: manahost/dialog.py:295
+msgid "Invalid input"
+msgstr "Entrada no vàlida"
+
+#: manahost/dialog.py:296
+#, python-format
+msgid ""
+"One or more fields contain invalid values.\n"
+"\n"
+"Details: %s"
+msgstr ""
+"Un o més camps contenen valors no vàlids.\n"
+"\n"
+"Detalls: %s"
+
+#: manahost/dialog.py:301
+msgid "Save failed"
+msgstr "Ha fallat desar-ho."
+
+#: manahost/dialog.py:302
+#, python-format
+msgid ""
+"Unable to save hostname values through D-Bus.\n"
+"\n"
+"Details: %s"
+msgstr ""
+"No s'han pogut desar els valors del nom de l'amfitrió mitjançant D-Bus.\n"
+"\n"
+"Detalls: %s"
+
+#: manahost/dialog.py:315
+msgid "Reload failed"
+msgstr "La recàrrega ha fallat."
+
+#: manahost/dialog.py:316
+#, python-format
+msgid ""
+"Changes were sent, but reloading current system values failed.\n"
+"\n"
+"Details: %s"
+msgstr ""
+"S'han enviat els canvis, però no s'ha pogut tornar a carregar els valors "
+"actuals del sistema.\n"
+"\n"
+"Detalls: %s"
+
+#: manahost/helpinfo.py:26
+msgid "Go to index"
+msgstr "Ves a l'índex"
+
+#: manahost/helpinfo.py:27 manahost/helpinfo.py:45
+msgid "Editable fields"
+msgstr "Camps editables"
+
+#: manahost/helpinfo.py:28 manahost/helpinfo.py:66
+msgid "Chassis field policy"
+msgstr "Política del camp del xassís"
+
+#: manahost/helpinfo.py:29 manahost/helpinfo.py:76
+msgid "Applying changes"
+msgstr "S'apliquen els canvis"
+
+#: manahost/helpinfo.py:39
+msgid ""
+"This tool reads and writes hostname information through "
+"org.freedesktop.hostname1 on D-Bus."
+msgstr ""
+"Aquesta eina llegeix i escriu informació sobre el nom de l'amfitrió "
+"mitjançant org.freedesktop.hostname1 a D-Bus."
+
+#: manahost/helpinfo.py:47
+msgid ""
+"<ul><li><b>Hostname</b>: transient runtime hostname. This property is the "
+"actual hostname configured in the kernel.<br>It can be different from the "
+"static hostname. This property is never empty.</li><li><b>Static hostname</"
+"b>: persistent hostname saved on disk and configured in /etc/hostname.</"
+"li><li><b>Pretty hostname</b>: user-friendly display name. This property "
+"exposes the pretty hostname which is a free-form UTF-8 hostname for "
+"presentation to the user.<br>User interfaces should ensure that the pretty "
+"hostname and the static hostname stay in sync. E.g. when the former is "
+"<i>Lennart’s Computer</i> the latter should be <i>lennarts-computer</i>.</"
+"li><li><b>Icon name</b>: desktop icon identifier for the machine. This "
+"property exposes the icon name following the XDG icon naming specification."
+"<br>If not set, information such as the chassis type (see below) is used to "
+"find a suitable fallback icon name (i.e. <i>computer-laptop</i> vs. "
+"<i>computer-desktop</i> is picked based on the chassis information).<br>In "
+"that case an application should fall back to a replacement icon, for example "
+"<i>computer</i>.<br>If this property is set to the empty string, the "
+"automatic fallback name selection is enabled again.</li><li><b>Chassis</b>: "
+"hardware type (desktop, laptop, vm, server, etc.). This property exposes a "
+"chassis type, one of the currently defined chassis types.<br>Note that in "
+"most cases the chassis type will be determined automatically from DMI/SMBIOS/"
+"ACPI firmware information.<br>Writing to this setting is hence useful only "
+"to override misdetected chassis types, or to configure the chassis type if "
+"it could not be auto-detected.<br>Set this property to the empty string to "
+"reenable the automatic detection of the chassis type from firmware "
+"information.</li></ul>"
+msgstr ""
+"<ul><li><b>Nom de l'amfitrió</b>: nom d'amfitrió temporal (en temps "
+"d'execució). Aquesta propietat és el nom d'amfitrió real configurat al nucli."
+"<br> Pot ser diferent del nom d'amfitrió estàtic. Aquesta propietat mai no "
+"és buida.</li><li><b> Nom d'amfitrió estàtic</b>: nom d'amfitrió persistent "
+"desat al disc i configurat a /etc/hostname.</li><li><b> Nom d'amfitrió bonic "
+"(pretty)</b>: nom per mostrar, pensat per a l'usuari. Aquesta propietat "
+"exposa el nom descriptiu, que és un nom d'amfitrió en format lliure (UTF-8) "
+"destinat a ser presentat a l'usuari.<br> Les interfícies d'usuari han de "
+"garantir que el nom descriptiu i el nom d'amfitrió estàtic es mantinguin "
+"sincronitzats. Per exemple, si el primer és <i>L'ordinador d'en David</i>, "
+"el segon hauria de ser <i>lordinador-dendavid</i>.</li><li><b> Nom de la "
+"icona</b>: identificador de la icona d'escriptori per a la màquina. Aquesta "
+"propietat exposa el nom de la icona seguint l'especificació de nomenclatura "
+"d'icones XDG. <br>Si no s'ha definit, s'usa informació com ara el tipus de "
+"xassís (vegeu-ho més avall) per trobar un nom d'icona alternatiu adequat (p. "
+"ex., es tria <i>ordinador-portàtil</i> o <i>ordinador-escriptori</i> segons "
+"la informació del xassís). <br>En aquest cas, l'aplicació hauria d'usar una "
+"icona de substitució, per exemple <i>ordinador</i>. <br>Si aquesta propietat "
+"s'estableix com a cadena buida, es torna a activar la selecció automàtica "
+"del nom alternatiu.</li></li><b> Xassís</b>: tipus de maquinari (escriptori, "
+"portàtil, màquina virtual, servidor, etc.). Aquesta propietat exposa un "
+"tipus de xassís, escollit d'entre els tipus definits actualment.<br> Tingueu "
+"en compte que, en la majoria dels casos, el tipus de xassís es determinarà "
+"automàticament a partir de la informació del microprogramari DMI/SMBIOS/"
+"ACPI. <br>Per tant, modificar aquest paràmetre només és útil per corregir "
+"tipus de xassís detectats erròniament, o per configurar el tipus de xassís "
+"si no s'ha pogut detectar automàticament. <br>Establiu aquesta propietat com "
+"a cadena buida per tornar a activar la detecció automàtica del tipus de "
+"xassís a partir de la informació del microprogramari.</li></ul>"
+
+#: manahost/helpinfo.py:68
+msgid ""
+"Chassis is usually auto-detected correctly by the system. For safety, manual "
+"editing is disabled by default when a value already exists. If chassis is "
+"empty, manual editing is enabled by default through the dedicated checkbox."
+msgstr ""
+"Normalment, el sistema detecta el xassís correctament de manera automàtica. "
+"Per seguretat, l'edició manual està desactivada per defecte si ja existeix "
+"un valor. Si el xassís és buit, l'edició manual està habilitada per defecte "
+"mitjançant la casella de verificació específica."
+
+#: manahost/helpinfo.py:78
+msgid ""
+"After pressing Save, changes are sent through D-Bus and the dialog reloads "
+"values from the running system to show the effective state."
+msgstr ""
+"Després de prémer a Desa, els canvis s'envien a través de D-Bus i el diàleg "
+"torna a carregar els valors del sistema en execució per mostrar l'estat "
+"efectiu."
