@@ -1,0 +1,390 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the manahost package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+# Translators:
+# Florin Cătălin RUSSEN <cfrussen@yahoo.co.uk>, 2026
+# Yuri Chornoivan <yurchor@ukr.net>, 2026
+# Aurelian R, 2026
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: manahost 0.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 17:15+0100\n"
+"PO-Revision-Date: 2026-11-02 17:41+0000\n"
+"Last-Translator: Aurelian R, 2026\n"
+"Language-Team: Romanian (https://app.transifex.com/MageiaLinux/teams/9361/"
+"ro/)\n"
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1?0:(((n%100>19)||((n%100==0)&&(n!=0)))?"
+"2:1));\n"
+
+#: manahost/__init__.py:36
+msgid "manahost - ManaTools hostname control"
+msgstr "manahost - Controlul numelui de gazdă în ManaTools"
+
+#: manahost/__init__.py:39
+msgid ""
+"Graphical hostname control tool using org.freedesktop.hostname1 with a "
+"backend-independent ManaTools Abstract User Interface."
+msgstr ""
+"Instrument grafic pentru gestionarea numelui de gazdă, care utilizează "
+"org.freedesktop.hostname1 împreună cu o interfață abstractă pentru "
+"utilizator (Abstract User Interface) din cadrul ManaTools, independentă de "
+"backend."
+
+#: manahost/__init__.py:44
+msgid "Manage the system hostname through the systemd hostname1 API."
+msgstr ""
+"Gestionează numele gazdei sistemului prin intermediul API-ului hostname1 al "
+"systemd."
+
+#: manahost/app.py:74
+msgid "show this help message and exit"
+msgstr "afișează acest mesaj de ajutor și ieși"
+
+#: manahost/app.py:75
+msgid "start using Gtk backend"
+msgstr "folosiți backend-ul Gtk"
+
+#: manahost/app.py:76
+msgid "start using ncurses backend"
+msgstr "folosiți backend-ul ncurses"
+
+#: manahost/app.py:77
+msgid "start using Qt backend"
+msgstr "folosiți backend-ul Qt"
+
+#: manahost/app.py:78
+msgid "directory containing localization strings (developer only)"
+msgstr "director care conține șiruri de localizare (doar pentru dezvoltatori)"
+
+#: manahost/app.py:79
+msgid "show application version and exit"
+msgstr "afișează versiunea aplicației și iese"
+
+#: manahost/app.py:82 manahost/app.py:83
+msgid "options"
+msgstr "opțiuni"
+
+#: manahost/app.py:137
+msgid "Developers"
+msgstr "Dezvoltatori"
+
+#: manahost/app.py:143
+msgid "Project Links"
+msgstr "Linkuri de proiect"
+
+#: manahost/app.py:150
+msgid "Runtime"
+msgstr "Timp de execuție"
+
+#: manahost/app.py:177
+msgid "Enable application logging on the console."
+msgstr "Activați înregistrarea aplicației pe consolă."
+
+#: manahost/app.py:178
+msgid "Write log entries to PATHNAME instead of the console."
+msgstr "Scrie intrările de jurnal în PATHNAME, în loc de consolă."
+
+#: manahost/app.py:179
+msgid "Enable debug logging output."
+msgstr "Activează generarea de jurnale de depanare."
+
+#: manahost/dialog.py:37
+msgid "Transient hostname for the current running system."
+msgstr "Nume de gazdă temporar pentru sistemul care rulează în prezent."
+
+#: manahost/dialog.py:38
+msgid "Persistent hostname stored on disk and used at boot."
+msgstr "Nume de gazdă persistent, stocat pe disc și utilizat la pornire."
+
+#: manahost/dialog.py:39
+msgid "Human-friendly hostname used in desktop and shell views."
+msgstr ""
+"Nume de gazdă ușor de înțeles de către oameni, utilizat în interfețele de "
+"tip desktop și shell."
+
+#: manahost/dialog.py:40
+msgid "Desktop icon name representing the machine class."
+msgstr "Numele pictogramei de pe desktop care reprezintă clasa mașiniii."
+
+#: manahost/dialog.py:41
+msgid "Hardware chassis type (desktop, laptop, vm, server, etc.)."
+msgstr "Tipul de hardware (desktop, laptop, mașină virtuală, server etc.)."
+
+#: manahost/dialog.py:63
+msgid "System hostname"
+msgstr "Numele gazdă al sistemului"
+
+#: manahost/dialog.py:64
+msgid "Hostname"
+msgstr "Numele de gazdă"
+
+#: manahost/dialog.py:65
+msgid "Static hostname"
+msgstr "Numele de gazdă static"
+
+#: manahost/dialog.py:66
+msgid "Pretty hostname"
+msgstr "Nume de gazdă descriptiv"
+
+#: manahost/dialog.py:67
+msgid "Icon name"
+msgstr "Nume pictogramă"
+
+#: manahost/dialog.py:68
+msgid "Chassis"
+msgstr "Carcasă"
+
+#: manahost/dialog.py:71
+msgid "System information"
+msgstr "Informații despre sistem"
+
+#: manahost/dialog.py:72
+msgid "Kernel"
+msgstr "Nucleu"
+
+#: manahost/dialog.py:73
+msgid "Operating system"
+msgstr "Sistem de operare"
+
+#: manahost/dialog.py:74
+msgid "Hardware vendor"
+msgstr "Furnizor de hardware"
+
+#: manahost/dialog.py:75
+msgid "Hardware model"
+msgstr "Model hardware"
+
+#: manahost/dialog.py:76
+msgid "Hardware SKU"
+msgstr "SKU hardware"
+
+#: manahost/dialog.py:77
+msgid "Hardware version"
+msgstr "Versiune hardware"
+
+#: manahost/dialog.py:78
+msgid "Firmware version"
+msgstr "Versiune microcod"
+
+#: manahost/dialog.py:79
+msgid "Firmware date"
+msgstr "Data microcodului"
+
+#: manahost/dialog.py:80
+msgid "Machine ID"
+msgstr "ID-ul mașinii"
+
+#: manahost/dialog.py:81
+msgid "Boot ID"
+msgstr "IDl de pornire"
+
+#: manahost/dialog.py:86
+msgid "&Help"
+msgstr "&Ajutor"
+
+#: manahost/dialog.py:87
+msgid "Open help with field descriptions and usage notes."
+msgstr ""
+"Deschide meniul de ajutor cu descrieri ale câmpurilor și note privind "
+"utilizarea."
+
+#: manahost/dialog.py:90
+msgid "&About"
+msgstr "&Despre"
+
+#: manahost/dialog.py:91
+msgid "Show application information, version and credits."
+msgstr "Afișează informații despre aplicație, versiune și credite."
+
+#: manahost/dialog.py:94
+msgid "&Save"
+msgstr "&Salvează"
+
+#: manahost/dialog.py:96
+msgid "Save modified hostname values to the system."
+msgstr "Salvează în sistem valorile modificate ale numelui de gazdă."
+
+#: manahost/dialog.py:99
+msgid "&Close"
+msgstr "În&chide"
+
+#: manahost/dialog.py:100
+msgid "Close this dialog without applying new changes."
+msgstr "Închideți această fereastră de dialog fără a aplica noile modificări."
+
+#: manahost/dialog.py:185
+msgid "Allow editing chassis manually"
+msgstr "Permite editarea manuală a șasiului"
+
+#: manahost/dialog.py:189
+msgid "Enable only if automatic chassis detection is missing or incorrect."
+msgstr ""
+"Activați numai dacă detectarea automată a șasiului lipsește sau este "
+"incorectă."
+
+#: manahost/dialog.py:233
+msgid "Preview"
+msgstr "Previzualizare"
+
+#: manahost/dialog.py:236
+msgid "Preview of the icon selected in Icon name."
+msgstr "Previzualizare a pictogramei selectate în „Nume pictogramă”."
+
+#: manahost/dialog.py:295
+msgid "Invalid input"
+msgstr "Date de intrare eronate"
+
+#: manahost/dialog.py:296
+#, python-format
+msgid ""
+"One or more fields contain invalid values.\n"
+"\n"
+"Details: %s"
+msgstr ""
+"Una sau mai multe intrări conțin valori eronate.\n"
+"\n"
+"Detalii:%s"
+
+#: manahost/dialog.py:301
+msgid "Save failed"
+msgstr "Salvarea a eșuat"
+
+#: manahost/dialog.py:302
+#, python-format
+msgid ""
+"Unable to save hostname values through D-Bus.\n"
+"\n"
+"Details: %s"
+msgstr ""
+"Nu s-au putut salva valorile numelui de gazdă prin D-Bus.\n"
+"\n"
+"Detalii: %s"
+
+#: manahost/dialog.py:315
+msgid "Reload failed"
+msgstr "Reîncărcarea a eșuat"
+
+#: manahost/dialog.py:316
+#, python-format
+msgid ""
+"Changes were sent, but reloading current system values failed.\n"
+"\n"
+"Details: %s"
+msgstr ""
+"Modificările au fost trimise, dar reîncărcarea valorilor curente ale "
+"sistemului a eșuat.\n"
+"\n"
+"Detalii: %s"
+
+#: manahost/helpinfo.py:26
+msgid "Go to index"
+msgstr "Mergi la index"
+
+#: manahost/helpinfo.py:27 manahost/helpinfo.py:45
+msgid "Editable fields"
+msgstr "Intrări editabile"
+
+#: manahost/helpinfo.py:28 manahost/helpinfo.py:66
+msgid "Chassis field policy"
+msgstr "Politica privind descrierea șasiurilor"
+
+#: manahost/helpinfo.py:29 manahost/helpinfo.py:76
+msgid "Applying changes"
+msgstr "Se aplică modificările"
+
+#: manahost/helpinfo.py:39
+msgid ""
+"This tool reads and writes hostname information through "
+"org.freedesktop.hostname1 on D-Bus."
+msgstr ""
+"Acest instrument citește și scrie informații despre numele gazdei prin "
+"org.freedesktop.hostname1 pe D-Bus."
+
+#: manahost/helpinfo.py:47
+msgid ""
+"<ul><li><b>Hostname</b>: transient runtime hostname. This property is the "
+"actual hostname configured in the kernel.<br>It can be different from the "
+"static hostname. This property is never empty.</li><li><b>Static hostname</"
+"b>: persistent hostname saved on disk and configured in /etc/hostname.</"
+"li><li><b>Pretty hostname</b>: user-friendly display name. This property "
+"exposes the pretty hostname which is a free-form UTF-8 hostname for "
+"presentation to the user.<br>User interfaces should ensure that the pretty "
+"hostname and the static hostname stay in sync. E.g. when the former is "
+"<i>Lennart’s Computer</i> the latter should be <i>lennarts-computer</i>.</"
+"li><li><b>Icon name</b>: desktop icon identifier for the machine. This "
+"property exposes the icon name following the XDG icon naming specification."
+"<br>If not set, information such as the chassis type (see below) is used to "
+"find a suitable fallback icon name (i.e. <i>computer-laptop</i> vs. "
+"<i>computer-desktop</i> is picked based on the chassis information).<br>In "
+"that case an application should fall back to a replacement icon, for example "
+"<i>computer</i>.<br>If this property is set to the empty string, the "
+"automatic fallback name selection is enabled again.</li><li><b>Chassis</b>: "
+"hardware type (desktop, laptop, vm, server, etc.). This property exposes a "
+"chassis type, one of the currently defined chassis types.<br>Note that in "
+"most cases the chassis type will be determined automatically from DMI/SMBIOS/"
+"ACPI firmware information.<br>Writing to this setting is hence useful only "
+"to override misdetected chassis types, or to configure the chassis type if "
+"it could not be auto-detected.<br>Set this property to the empty string to "
+"reenable the automatic detection of the chassis type from firmware "
+"information.</li></ul>"
+msgstr ""
+"<ul><li><b>Nume gazdă (Hostname)</b>: nume gazdă temporar, activ în timpul "
+"rulării. <br>Această proprietate reprezintă numele gazdă efectiv configurat "
+"în nucleu (kernel). Poate fi diferit de numele gazdă static. Această "
+"proprietate nu este niciodată goală. </li><li><b>Nume gazdă static</b>: nume "
+"gazdă persistent, salvat pe disc și configurat în fișierul /etc/hostname. </"
+"li><li><b>Nume gazdă descriptiv („pretty hostname”)</b>: un nume ușor de "
+"recunoscut de către utilizator. Această proprietate expune numele "
+"descriptiv, care este un nume gazdă în format UTF-8, cu formă liberă, "
+"destinat afișării către utilizator. <br>Interfețele cu utilizatorul ar "
+"trebui să asigure sincronizarea dintre numele descriptiv și numele gazdă "
+"static. De exemplu, dacă primul este <i>„Lennart’s Computer”</i>, cel de-al "
+"doilea ar trebui să fie <i>„lennarts-computer”</i>. </li><li><b>Nume "
+"pictogramă</b>: identificator al pictogramei de desktop pentru sistemul "
+"respectiv. Această proprietate expune numele pictogramei, respectând "
+"specificația XDG pentru denumirea pictogramelor. <br>Dacă nu este setată, se "
+"utilizează informații precum tipul de șasiu (vezi mai jos) pentru a "
+"determina o pictogramă alternativă adecvată (de exemplu, se alege "
+"<i>„computer-laptop”</i> sau <i>„computer-desktop”</i> pe baza informațiilor "
+"despre șasiu). <br>În acest caz, o aplicație ar trebui să utilizeze o "
+"pictogramă de rezervă, cum ar fi <i>„computer”</i>. <br>Dacă această "
+"proprietate este setată ca șir gol, se reactivează selectarea automată a "
+"numelui pictogramei. </li><li><b>Șasiu</b>: tipul de hardware (desktop, "
+"laptop, mașină virtuală/VM, server etc.). Această proprietate indică tipul "
+"de șasiu, fiind unul dintre tipurile definite în prezent. <br>De reținut că, "
+"în majoritatea cazurilor, tipul de șasiu este determinat automat pe baza "
+"informațiilor din firmware (DMI/SMBIOS/ACPI). <br>Prin urmare, modificarea "
+"acestei setări este utilă doar pentru a corecta un tip de șasiu detectat "
+"greșit sau pentru a configura tipul de șasiu în cazul în care acesta nu a "
+"putut fi detectat automat. <br>Setați această proprietate ca șir gol pentru "
+"a reactiva detectarea automată a tipului de șasiu pe baza informațiilor din "
+"firmware.</li></ul>"
+
+#: manahost/helpinfo.py:68
+msgid ""
+"Chassis is usually auto-detected correctly by the system. For safety, manual "
+"editing is disabled by default when a value already exists. If chassis is "
+"empty, manual editing is enabled by default through the dedicated checkbox."
+msgstr ""
+"Șasiul este, de obicei, detectat automat și corect de către sistem. Din "
+"motive de siguranță, editarea manuală este dezactivată implicit atunci când "
+"există deja o valoare. Dacă șasiul nu este specificat, editarea manuală este "
+"activată implicit prin intermediul casetei de selectare dedicate."
+
+#: manahost/helpinfo.py:78
+msgid ""
+"After pressing Save, changes are sent through D-Bus and the dialog reloads "
+"values from the running system to show the effective state."
+msgstr ""
+"După apăsarea butonului Salvare, modificările sunt transmise prin D-Bus, iar "
+"fereastra de dialog reîncarcă valorile din sistemul aflat în execuție pentru "
+"a afișa starea efectivă."
