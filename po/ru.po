@@ -5,6 +5,7 @@
 #
 # Translators:
 # Yuri Chornoivan <yurchor@ukr.net>, 2026
+# lifeslice <root@lifeslice.ru>, 2026
 # AlexL <loginov.alex.valer@gmail.com>, 2026
 #
 #, fuzzy
@@ -27,7 +28,7 @@ msgstr ""
 
 #: manahost/__init__.py:36
 msgid "manahost - ManaTools hostname control"
-msgstr ""
+msgstr "manahost — управление именем узла ManaTools"
 
 #: manahost/__init__.py:39
 msgid ""
@@ -46,31 +47,31 @@ msgstr ""
 
 #: manahost/app.py:74
 msgid "show this help message and exit"
-msgstr ""
+msgstr "показать этот модуль помощи и выйти"
 
 #: manahost/app.py:75
 msgid "start using Gtk backend"
-msgstr ""
+msgstr "запустить через Gtk-бэкенд"
 
 #: manahost/app.py:76
 msgid "start using ncurses backend"
-msgstr ""
+msgstr "запустить через ncurses-бэкенд"
 
 #: manahost/app.py:77
 msgid "start using Qt backend"
-msgstr ""
+msgstr "запустить через Qt-бэкенд"
 
 #: manahost/app.py:78
 msgid "directory containing localization strings (developer only)"
-msgstr ""
+msgstr "каталог, содержащий локализованные строки (только для разработчиков)"
 
 #: manahost/app.py:79
 msgid "show application version and exit"
-msgstr ""
+msgstr "показать версию программы и выйти"
 
 #: manahost/app.py:82 manahost/app.py:83
 msgid "options"
-msgstr ""
+msgstr "параметры"
 
 #: manahost/app.py:137
 msgid "Developers"
@@ -338,6 +339,33 @@ msgid ""
 "reenable the automatic detection of the chassis type from firmware "
 "information.</li></ul>"
 msgstr ""
+"<ul><li><b>Имя узла</b>: временное имя узла во время работы. Это свойство "
+"задаёт фактическое имя узла, настроенное в ядре.<br>Оно может отличаться от "
+"статического имени узла. Это свойство никогда не бывает пустым.</"
+"li><li><b>Статическое имя узла</b>: постоянное имя узла, сохранённое на "
+"диске и настроенное в /etc/hostname.</li><li><b>Понятное имя узла</b>: "
+"удобное для пользователя отображаемое имя. Это свойство задаёт понятное имя "
+"узла в произвольном формате UTF-8 для отображения пользователю."
+"<br>Интерфейсы пользователя должны следить за тем, чтобы понятное имя узла и "
+"статическое имя узла оставались согласованными. Например, если первое — "
+"<i>Lennart’s Computer</i>, вторым должно быть <i>lennarts-computer</i>.</"
+"li><li><b>Имя значка</b>: идентификатор значка рабочего стола для "
+"компьютера. Это свойство задаёт имя значка в соответствии со спецификацией "
+"именования значков XDG.<br>Если оно не задано, для выбора подходящего "
+"резервного имени значка используются такие данные, как тип корпуса (см. "
+"ниже) — например, на их основе выбирается <i>computer-laptop</i> или "
+"<i>computer-desktop</i>.<br>В этом случае приложению следует использовать "
+"запасной значок, например <i>computer</i>.<br>Если задать для этого свойства "
+"пустую строку, автоматический выбор резервного имени снова включится.</"
+"li><li><b>Корпус</b>: тип оборудования (настольный ПК, ноутбук, виртуальная "
+"машина, сервер и т. д.). Это свойство задаёт тип корпуса из числа "
+"определённых в данный момент.<br>Учтите, что в большинстве случаев тип "
+"корпуса определяется автоматически по данным прошивки DMI/SMBIOS/ACPI."
+"<br>Поэтому запись в этот параметр полезна только для переопределения "
+"неверно определённого типа корпуса или для его настройки, если "
+"автоопределение не сработало.<br>Укажите для этого свойства пустую строку, "
+"чтобы снова включить автоматическое определение типа корпуса по данным "
+"прошивки.</li></ul>"
 
 #: manahost/helpinfo.py:68
 msgid ""
@@ -358,65 +386,3 @@ msgstr ""
 "После нажатия кнопки «Сохранить» изменения отправляются через D-Bus, а окно "
 "перезагружает значения из работающей системы, чтобы показать актуальное "
 "состояние."
-
-#~ msgid ""
-#~ "<ul><li><b>Hostname</b>: transient runtime hostname. This property is the "
-#~ "actual hostname configured in the kernel.<br>It can be different from the "
-#~ "static hostname. This property is never empty.</li><li><b>Static "
-#~ "hostname</b>: persistent hostname saved on disk and configured in /etc/"
-#~ "hostname.</li><li><b>Pretty hostname</b>: user-friendly display name. "
-#~ "This property exposes the pretty hostname which is a free-form UTF-8 "
-#~ "hostname for presentation to the user.<br>User interfaces should ensure "
-#~ "that the pretty hostname and the static hostname stay in sync. E.g. when "
-#~ "the former is <i>Lennart’s Computer</i> the latter should be <i>lennarts-"
-#~ "computer</i>.</li><li><b>Icon name</b>: desktop icon identifier for the "
-#~ "machine. This property exposes the icon name following the XDG icon "
-#~ "naming specification.<br>If not set, information such as the chassis type "
-#~ "(see below) is used to find a suitable fallback icon name (i.e. "
-#~ "<i>computer-laptop</i> vs. <i>computer-desktop</i> is picked based on the "
-#~ "chassis information). If no such data is available, the empty string is "
-#~ "returned.<br>In that case an application should fall back to a "
-#~ "replacement icon, for example <i>computer</i>.<br>If this property is set "
-#~ "to the empty string, the automatic fallback name selection is enabled "
-#~ "again.</li><li><b>Chassis</b>: hardware type (desktop, laptop, vm, "
-#~ "server, etc.). This property exposes a chassis type, one of the currently "
-#~ "defined chassis types.<br>Note that in most cases the chassis type will "
-#~ "be determined automatically from DMI/SMBIOS/ACPI firmware information."
-#~ "<br>Writing to this setting is hence useful only to override misdetected "
-#~ "chassis types, or to configure the chassis type if it could not be auto-"
-#~ "detected.<br>Set this property to the empty string to reenable the "
-#~ "automatic detection of the chassis type from firmware information.</li></"
-#~ "ul>"
-#~ msgstr ""
-#~ "<ul><li><b>Имя узла</b>: текущее временное имя узла. Это фактическое имя "
-#~ "узла, настроенное в ядре.<br>Оно может отличаться от статического имени "
-#~ "узла. Это значение никогда не бывает пустым.</li><li><b>Статическое имя "
-#~ "узла</b>: постоянное имя узла, сохраняемое на диске и заданное в файле /"
-#~ "etc/hostname.</li><li><b>Понятное имя</b>: удобное для пользователя имя "
-#~ "для отображения. Эта свойство представляет собой понятное имя узла в "
-#~ "произвольной форме UTF-8 для представления пользователю.<br>Интерфейсы "
-#~ "пользователя должны обеспечивать синхронизацию понятного и статического "
-#~ "имен узла. Например, если понятное имя — <i>Lennart’s Computer</i>, то "
-#~ "статическое имя должно быть <i>lennarts-computer</i>.</li><li><b>Имя "
-#~ "значка</b>: идентификатор значка компьютера для рабочего стола. Это "
-#~ "свойство задаёт имя значка в соответствии со спецификацией именования "
-#~ "значков XDG.<br>Если оно не задано, для поиска подходящего запасного "
-#~ "значка используются сведения о типе корпуса (см. ниже) — например, "
-#~ "выбирается <i>computer-laptop</i> или <i>computer-desktop</i> в "
-#~ "зависимости от информации о корпусе. Если такие данные отсутствуют, "
-#~ "возвращается пустая строка.<br>В таком случае приложение должно "
-#~ "использовать запасной значок, например <i>computer</i>.<br>Если для этого "
-#~ "свойства установлена пустая строка, автоматический выбор имени значка "
-#~ "включается снова.</li><li><b>Корпус</b>: тип аппаратного обеспечения "
-#~ "(десктоп, ноутбук, виртуальная машина, сервер и т. д.). Это свойство "
-#~ "определяет тип корпуса из числа предварительно определённых типов."
-#~ "<br>Обратите внимание, что в большинстве случаев тип корпуса определяется "
-#~ "автоматически на основе данных микропрограммы DMI/SMBIOS/ACPI.<br>Поэтому "
-#~ "запись в этот параметр полезна только для переопределения неправильно "
-#~ "определённого типа корпуса или для настройки типа корпуса, если его не "
-#~ "удалось обнаружить автоматически.<br>Установите для этого свойства пустую "
-#~ "строку, чтобы снова включить автоматическое определение типа корпуса по "
-#~ "данным микропрограммы.</li></ul>"
-
-#~ msgid "ManaTools manahost"
-#~ msgstr "manahost от ManaTools"
