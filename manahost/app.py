@@ -68,6 +68,17 @@ def _python_manatools_version() -> str:
         return "unknown"
 
 
+def _runtime_about_information() -> str:
+    """Return runtime framework and backend details for the About dialog."""
+    return (
+        f"<h3>{_("Runtime")}</h3>"
+        "<ul>"
+        f"<li><b>python-manatools:</b> {_python_manatools_version()}</li>"
+        f"<li><b>{_("User interface backend:")}</b> {MUI.YUI.backend_name()}</li>"
+        "</ul>"
+    )
+
+
 def _localize_legacy_appargs(parser):
     """Translate common AppArgs entries when using legacy python-manatools."""
     option_help_map = {
@@ -146,18 +157,12 @@ def _configure_application_metadata() -> None:
         f"<li><b>python-manatools: </b><a href='{APP_MANATOOLS_URL}'>{APP_MANATOOLS_URL}</a></li>"
         "</ul>"
     )
-    runtime_info = (
-        f"<h3>{_("Runtime")}</h3>"
-        "<ul>"
-        f"<li><b>python-manatools:</b> {_python_manatools_version()}</li>"
-        "</ul>"
-    )
     app.application_name = _(APP_DISPLAY_NAME)
     app.version = __version__
     app.license = APP_LICENSE
     app.description = _(APP_DESCRIPTION)
     app.authors = authors
-    app.information = information + runtime_info
+    app.information = information + _runtime_about_information()
     app.logo = APP_ICON_PATH
     try:
         app.setApplicationIcon(APP_ICON_NAME)
