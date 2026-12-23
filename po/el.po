@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: manahost 0.1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-28 17:15+0100\n"
+"POT-Creation-Date: 2026-12-23 14:12+0100\n"
 "PO-Revision-Date: 2026-11-02 17:41+0000\n"
 "Last-Translator: Dimitrios Glentadakis <dglent@free.fr>, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/MageiaLinux/teams/9361/el/)\n"
@@ -42,55 +42,59 @@ msgstr ""
 "systemd."
 
 #: manahost/app.py:74
+msgid "Runtime"
+msgstr "Περιβάλλον εκτέλεσης"
+
+#: manahost/app.py:77
+msgid "User interface backend:"
+msgstr ""
+
+#: manahost/app.py:85
 msgid "show this help message and exit"
 msgstr "εμφάνιση αυτού του μηνύματος βοήθειας και έξοδος"
 
-#: manahost/app.py:75
+#: manahost/app.py:86
 msgid "start using Gtk backend"
 msgstr "εκκίνηση με το υποσύστημα Gtk"
 
-#: manahost/app.py:76
+#: manahost/app.py:87
 msgid "start using ncurses backend"
 msgstr "εκκίνηση με το υποσύστημα ncurses"
 
-#: manahost/app.py:77
+#: manahost/app.py:88
 msgid "start using Qt backend"
 msgstr "εκκίνηση με το υποσύστημα Qt"
 
-#: manahost/app.py:78
+#: manahost/app.py:89
 msgid "directory containing localization strings (developer only)"
 msgstr ""
 "κατάλογος που περιέχει τις συμβολοσειρές μετάφρασης (μόνο για δημιουργούς)"
 
-#: manahost/app.py:79
+#: manahost/app.py:90
 msgid "show application version and exit"
 msgstr "εμφάνιση της έκδοσης της εφαρμογής και έξοδος"
 
-#: manahost/app.py:82 manahost/app.py:83
+#: manahost/app.py:93 manahost/app.py:94
 msgid "options"
 msgstr "επιλογές"
 
-#: manahost/app.py:137
+#: manahost/app.py:148
 msgid "Developers"
 msgstr "Δημιουργοί"
 
-#: manahost/app.py:143
+#: manahost/app.py:154
 msgid "Project Links"
 msgstr "Σύνδεσμοι έργου"
 
-#: manahost/app.py:150
-msgid "Runtime"
-msgstr "Περιβάλλον εκτέλεσης"
-
-#: manahost/app.py:177
+#: manahost/app.py:182
 msgid "Enable application logging on the console."
 msgstr "Ενεργοποίηση καταγραφής της εφαρμογής στην κονσόλα."
 
-#: manahost/app.py:178
+#: manahost/app.py:183
 msgid "Write log entries to PATHNAME instead of the console."
 msgstr "Εγγραφή καταχωρίσεων καταγραφής στο PATHNAME αντί για την κονσόλα."
 
-#: manahost/app.py:179
+#: manahost/app.py:184
 msgid "Enable debug logging output."
 msgstr "Ενεργοποίηση καταγραφής αποσφαλμάτωσης."
 

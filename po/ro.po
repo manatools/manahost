@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: manahost 0.1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-28 17:15+0100\n"
+"POT-Creation-Date: 2026-12-23 14:12+0100\n"
 "PO-Revision-Date: 2026-11-02 17:41+0000\n"
 "Last-Translator: Aurelian R, 2026\n"
 "Language-Team: Romanian (https://app.transifex.com/MageiaLinux/teams/9361/"
@@ -46,54 +46,58 @@ msgstr ""
 "systemd."
 
 #: manahost/app.py:74
-msgid "show this help message and exit"
-msgstr "afișează acest mesaj de ajutor și ieși"
-
-#: manahost/app.py:75
-msgid "start using Gtk backend"
-msgstr "folosiți backend-ul Gtk"
-
-#: manahost/app.py:76
-msgid "start using ncurses backend"
-msgstr "folosiți backend-ul ncurses"
-
-#: manahost/app.py:77
-msgid "start using Qt backend"
-msgstr "folosiți backend-ul Qt"
-
-#: manahost/app.py:78
-msgid "directory containing localization strings (developer only)"
-msgstr "director care conține șiruri de localizare (doar pentru dezvoltatori)"
-
-#: manahost/app.py:79
-msgid "show application version and exit"
-msgstr "afișează versiunea aplicației și iese"
-
-#: manahost/app.py:82 manahost/app.py:83
-msgid "options"
-msgstr "opțiuni"
-
-#: manahost/app.py:137
-msgid "Developers"
-msgstr "Dezvoltatori"
-
-#: manahost/app.py:143
-msgid "Project Links"
-msgstr "Linkuri de proiect"
-
-#: manahost/app.py:150
 msgid "Runtime"
 msgstr "Timp de execuție"
 
-#: manahost/app.py:177
+#: manahost/app.py:77
+msgid "User interface backend:"
+msgstr ""
+
+#: manahost/app.py:85
+msgid "show this help message and exit"
+msgstr "afișează acest mesaj de ajutor și ieși"
+
+#: manahost/app.py:86
+msgid "start using Gtk backend"
+msgstr "folosiți backend-ul Gtk"
+
+#: manahost/app.py:87
+msgid "start using ncurses backend"
+msgstr "folosiți backend-ul ncurses"
+
+#: manahost/app.py:88
+msgid "start using Qt backend"
+msgstr "folosiți backend-ul Qt"
+
+#: manahost/app.py:89
+msgid "directory containing localization strings (developer only)"
+msgstr "director care conține șiruri de localizare (doar pentru dezvoltatori)"
+
+#: manahost/app.py:90
+msgid "show application version and exit"
+msgstr "afișează versiunea aplicației și iese"
+
+#: manahost/app.py:93 manahost/app.py:94
+msgid "options"
+msgstr "opțiuni"
+
+#: manahost/app.py:148
+msgid "Developers"
+msgstr "Dezvoltatori"
+
+#: manahost/app.py:154
+msgid "Project Links"
+msgstr "Linkuri de proiect"
+
+#: manahost/app.py:182
 msgid "Enable application logging on the console."
 msgstr "Activați înregistrarea aplicației pe consolă."
 
-#: manahost/app.py:178
+#: manahost/app.py:183
 msgid "Write log entries to PATHNAME instead of the console."
 msgstr "Scrie intrările de jurnal în PATHNAME, în loc de consolă."
 
-#: manahost/app.py:179
+#: manahost/app.py:184
 msgid "Enable debug logging output."
 msgstr "Activează generarea de jurnale de depanare."
 
