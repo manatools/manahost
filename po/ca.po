@@ -48,7 +48,7 @@ msgstr "Versió d'execució"
 
 #: manahost/app.py:77
 msgid "User interface backend:"
-msgstr ""
+msgstr "Aplicació de fons de la interfície d'usuari:"
 
 #: manahost/app.py:85
 msgid "show this help message and exit"
