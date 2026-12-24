@@ -4,10 +4,11 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 #
 # Translators:
-# dragnadh, 2026
 # Marja van Waes, 2026
 # Dennis Holierhoek <dennis.hh@hotmail.com>, 2026
 # Yuri Chornoivan <yurchor@ukr.net>, 2026
+# Marcel Pol <marcel@timelord.nl>, 2026
+# dragnadh, 2026
 # Marc Laan, 2026
 #
 #, fuzzy
@@ -27,7 +28,7 @@ msgstr ""
 
 #: manahost/__init__.py:36
 msgid "manahost - ManaTools hostname control"
-msgstr ""
+msgstr "manahost - Beheer van de hostnaam via ManaTools"
 
 #: manahost/__init__.py:39
 msgid ""
@@ -48,35 +49,35 @@ msgstr "Runtime"
 
 #: manahost/app.py:77
 msgid "User interface backend:"
-msgstr ""
+msgstr "Backend gebruikersomgeving."
 
 #: manahost/app.py:85
 msgid "show this help message and exit"
-msgstr ""
+msgstr "toon deze help-boodschap en sluit af"
 
 #: manahost/app.py:86
 msgid "start using Gtk backend"
-msgstr ""
+msgstr "begin met gebruik van Gtk-backend"
 
 #: manahost/app.py:87
 msgid "start using ncurses backend"
-msgstr ""
+msgstr "begin met gebruik van ncurses-backend"
 
 #: manahost/app.py:88
 msgid "start using Qt backend"
-msgstr ""
+msgstr "begin met gebruik van Qt-backend"
 
 #: manahost/app.py:89
 msgid "directory containing localization strings (developer only)"
-msgstr ""
+msgstr "map met lokalisatiestrings (enkel voor ontwikkelaars)"
 
 #: manahost/app.py:90
 msgid "show application version and exit"
-msgstr ""
+msgstr "Toon programmaversie en sluit af"
 
 #: manahost/app.py:93 manahost/app.py:94
 msgid "options"
-msgstr ""
+msgstr "opties"
 
 #: manahost/app.py:148
 msgid "Developers"
@@ -337,6 +338,34 @@ msgid ""
 "reenable the automatic detection of the chassis type from firmware "
 "information.</li></ul>"
 msgstr ""
+"<ul><li><b>Hostname</b>: tijdelijke runtime-hostnaam. Deze eigenschap is de "
+"werkelijke hostnaam zoals geconfigureerd in de kernel.<br>Deze kan afwijken "
+"van de statische hostnaam. Deze eigenschap is nooit leeg.</"
+"li><li><b>Statische hostname</b>: permanente hostname die is opgeslagen op "
+"de schijf en is vastgelegd in /etc/hostname.</li><li><b>Leesbarehostname</"
+"b>:  Deze eigenschap bevat de 'pretty'-hostnaam, een vrije UTF-8-tekenreeks "
+"die bedoeld is voor presentatie aan de gebruiker.<br>Gebruikersinterfaces "
+"dienen ervoor te zorgen dat de 'pretty'-hostnaam en de statische hostnaam "
+"synchroon blijven; als de ene bijvoorbeeld heet<i>Lennart’s Computer</i> dan "
+"moet de andere heten <i>lennarts-computer</i>.</li><li><b>Icon naam</b>:  "
+"identificatie voor het bureaubladicoon van de machine. Deze eigenschap bevat "
+"de icoonnaam volgens de XDG-specificatie voor icoonnamen. <br>Indien niet "
+"ingesteld, wordt informatie zoals het type behuizing (zie hieronder) "
+"gebruikt om een ​​geschikt alternatief icoon te bepalen (zo wordt bijv. "
+"<i>computer-laptop</i> vs. <i>computer-desktop</i> gekozen op basis van de "
+"chassis informatie).<br>In dat geval dient een applicatie terug te vallen op "
+"een vervangend icoon, zoals  <i>computer</i>.<br>Als deze eigenschap wordt "
+"ingesteld op een lege tekenreeks, wordt de automatische selectie van een "
+"alternatieve naam opnieuw ingeschakeld. </li><li><b>Chassis</b>: hardware "
+"type (desktop, laptop, vm, server, etc.). Deze eigenschap geeft het type "
+"behuizing aan, gekozen uit de reeds gedefinieerde chassis-typen. <br>Merk op "
+"dat het type behuizing in de meeste gevallen automatisch wordt bepaald aan "
+"de hand van DMI/SMBIOS/ACPI-firmware-informatie.<br>Het aanpassen van deze "
+"instelling is daarom alleen nuttig om een ​​onjuist gedetecteerd type "
+"behuizing te corrigeren, of om het type behuizing handmatig in te stellen "
+"als automatische detectie niet mogelijk was. <br>Stel deze eigenschap in op "
+"een lege tekenreeks om de automatische detectie van het type behuizing op "
+"basis van firmware-informatie opnieuw in te schakelen.</li></ul>"
 
 #: manahost/helpinfo.py:68
 msgid ""
@@ -358,68 +387,3 @@ msgstr ""
 "Na het indrukken van 'Opslaan' worden de wijzigingen via D-Bus verstuurd en "
 "laadt het dialoogvenster de waarden opnieuw vanuit het draaiende systeem om "
 "de actuele status weer te geven."
-
-#~ msgid ""
-#~ "<ul><li><b>Hostname</b>: transient runtime hostname. This property is the "
-#~ "actual hostname configured in the kernel.<br>It can be different from the "
-#~ "static hostname. This property is never empty.</li><li><b>Static "
-#~ "hostname</b>: persistent hostname saved on disk and configured in /etc/"
-#~ "hostname.</li><li><b>Pretty hostname</b>: user-friendly display name. "
-#~ "This property exposes the pretty hostname which is a free-form UTF-8 "
-#~ "hostname for presentation to the user.<br>User interfaces should ensure "
-#~ "that the pretty hostname and the static hostname stay in sync. E.g. when "
-#~ "the former is <i>Lennart’s Computer</i> the latter should be <i>lennarts-"
-#~ "computer</i>.</li><li><b>Icon name</b>: desktop icon identifier for the "
-#~ "machine. This property exposes the icon name following the XDG icon "
-#~ "naming specification.<br>If not set, information such as the chassis type "
-#~ "(see below) is used to find a suitable fallback icon name (i.e. "
-#~ "<i>computer-laptop</i> vs. <i>computer-desktop</i> is picked based on the "
-#~ "chassis information). If no such data is available, the empty string is "
-#~ "returned.<br>In that case an application should fall back to a "
-#~ "replacement icon, for example <i>computer</i>.<br>If this property is set "
-#~ "to the empty string, the automatic fallback name selection is enabled "
-#~ "again.</li><li><b>Chassis</b>: hardware type (desktop, laptop, vm, "
-#~ "server, etc.). This property exposes a chassis type, one of the currently "
-#~ "defined chassis types.<br>Note that in most cases the chassis type will "
-#~ "be determined automatically from DMI/SMBIOS/ACPI firmware information."
-#~ "<br>Writing to this setting is hence useful only to override misdetected "
-#~ "chassis types, or to configure the chassis type if it could not be auto-"
-#~ "detected.<br>Set this property to the empty string to reenable the "
-#~ "automatic detection of the chassis type from firmware information.</li></"
-#~ "ul>"
-#~ msgstr ""
-#~ "<ul><li><b>Hostnaam</b>: tijdelijke runtime-hostnaam. Deze eigenschap is "
-#~ "de werkelijke hostnaam zoals ingesteld in de kernel.<br>Deze kan afwijken "
-#~ "van de statische hostnaam. Deze eigenschap is nooit leeg. .</"
-#~ "li><li><b>Statische hostnaam</b>: permanente hostname is opgeslagen op "
-#~ "schijf en ingesteld in /etc/hostname.</li><li><b>Leesvriendelijke "
-#~ "hostname</b>: een gebruiksvriendelijke weergavenaam. Deze eigenschap "
-#~ "bevat de 'leesvriendelijke'-hostnaam, een vrije UTF-8-tekenreeks die "
-#~ "bedoeld is voor presentatie aan de gebruiker.<br>Gebruikersinterfaces "
-#~ "dienen ervoor te zorgen dat de 'leesvriendelijke'-hostnaam en de "
-#~ "statische hostnaam synchroon blijven; als de 'leesvriendelijke'-hostnaam "
-#~ "bijvoorbeeld <i>Lennart’s Computer</i> is, dan hoort die laatste te "
-#~ "heten: <i>lennarts-computer</i>.</li><li><b>Icoon-naam</b>: identificatie "
-#~ "voor het bureaubladicoon van de machine. Deze eigenschap bevat de "
-#~ "icoonnaam volgens de XDG-specificatie voor icoonnamen.<br>Indien niet "
-#~ "ingesteld, dan wordt informatie zoals het type behuizing (zie hieronder) "
-#~ "gebruikt om een ​​geschikt alternatief te bepalen. Zo wordt bijvoorbeeld "
-#~ "<i>computer-laptop</i> vs. <i>computer-desktop</i> gekozen op basis van "
-#~ "de chassis-informatie. Als dergelijke informatie niet beschikbaar is, "
-#~ "wordt een lege tekenreeks teruggestuurd.<br>In dat geval dient een "
-#~ "programma terug te vallen op een standaardicoon, zoals<i>computer</i>."
-#~ "<br>Als deze eigenschap wordt ingesteld op een lege tekenreeks, wordt de "
-#~ "automatische selectie van de icoonnaam opnieuw geactiveerd. </"
-#~ "li><li><b>Chassis (behuizing)</b>: hardware-type (desktop, laptop, VM, "
-#~ "server, etc.). Deze eigenschap geeft een chassis-type weer, gekozen uit "
-#~ "de reeks gedefinieerde typen. <br>Merk op dat het type behuizing in de "
-#~ "meeste gevallen automatisch wordt bepaald aan de hand van DMI/SMBIOS/ACPI-"
-#~ "firmware-gegevens. <br>Het handmatig instellen van deze waarde is daarom "
-#~ "alleen nuttig om een ​​onjuist gedetecteerd type behuizing te corrigeren, "
-#~ "of om het type behuizing op te geven wanneer automatische detectie niet "
-#~ "mogelijk was. <br>Stel deze eigenschap in op een lege tekenreeks, om de "
-#~ "automatische detectie van het type behuizing op basis van "
-#~ "firmwaregegevens opnieuw in te schakelen.</li></ul>"
-
-#~ msgid "ManaTools manahost"
-#~ msgstr "ManaTools manahost"
