@@ -203,6 +203,8 @@ def main(argv=None):
         return 0
 
     try:
+        if getattr(args, "full_screen", False):
+            MUI.YUI.app().setFullScreen(True)
         _configure_application_metadata()
         snapshot = HostnameStatus.load()
         logger.info("Loaded hostname snapshot from %s", snapshot.source)
